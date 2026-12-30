@@ -1,6 +1,6 @@
 # AI API 中转站价格表 · Claude Code / Codex
 
-420 家卖 Claude、450 家卖 GPT 的中转站，每家登录后读站内分组倍率核价，折成「占官方价」（官方价 = 100%）。数据更新于 2026-12-30。
+419 家卖 Claude、449 家卖 GPT 的中转站，每家登录后读站内分组倍率核价，折成「占官方价」（官方价 = 100%）。数据更新于 2026-12-30。
 
 网页版（可按模型、号池、计价模式筛选）：https://www.tokenplus.app
 
@@ -15,7 +15,7 @@
 
 ## Claude（Claude Code）
 
-420 家 / 2617 档。网页版：https://www.tokenplus.app/claude
+419 家 / 2615 档。网页版：https://www.tokenplus.app/claude
 
 | # | 站点 | 占官方价 | 站上倍率 | 档位 | 计价 | 核价日 | |
 | --: | --- | --: | --- | --- | --- | --- | --- |
@@ -112,75 +112,75 @@
 | 91 | [Moniker](https://aimoniker.top?utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | aws云厂反代，满智商，85%缓，无f（awsq-claude） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/moniker) |
 | 92 | [BossClaw](https://www.bossclaw.org?utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | 一直维护 保持稳定（BossClaw-Kiro） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/bossclaw) |
 | 93 | [汪汪の中转站](https://api.hyhawang.com?utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | kiro 便宜 | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/hyhawang) |
-| 94 | [SaTuoAPI](https://satuoapi.online/sign-up?aff=beZ0&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | Claude Kiro · 高缓存 · Fable为映射（Claude Kiro Free） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/satuoapi) |
-| 95 | [9K视界](https://api.9ksj.com/register?aff=DLLWT8MC2EQ8&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | 极速代码推理（Claude-4.6极速） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/9ksj) |
-| 96 | [aogproxy.cc](https://api.aogproxy.cc/register?aff=TSARLHG6YYKE&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | 本渠道为 kiro反代，不支持fable5（kiro 1x 90%高缓存版本） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aogproxy) |
-| 97 | [cfa426.com](https://cfa426.com/register?aff=eLI3&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | claude-kiro0.12 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/cfa426) |
-| 98 | [Yunsuisui中转](https://api.yunsuisui.top/register?aff=UQUY27UNAHYY&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | 先测后用,又纯又稳定（CC015-Kiro特惠） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/yunsuisui) |
-| 99 | [MX-AI](https://mxzzz.xyz/register?aff=SiKd&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | 普通Kiro 80-90缓存左右 价格最低 支持全客户端！（Claude-krio-反代） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/mx-ai) |
-| 100 | [Vexlune Hub](https://hub.vexlune.com/register?aff=ZHHJZSCHSVBS&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | Claude Kiro福利分组，此分组不保证可用性。（Claude 福利） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/vexlune) |
-| 101 | [Dmxcode](https://kuai.dmxcode.com?utm_source=tokenplus.app&utm_medium=referral) | 2.3% | 0.15x | 逆向渠道（按量-cc-krio-有缓存） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dmxcode) |
-| 102 | [Sum API](https://api.codexing.cn/sign-up?aff=hFXh&utm_source=tokenplus.app&utm_medium=referral) | 2.3% | 0.4x | 限时福利，带缓存，Kiro逆向（ClaudeCode Kiro-1） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/sum-api) |
-| 103 | [w2api](https://w2api.xyz/register?aff=ZDY4DEHDTQU7&utm_source=tokenplus.app&utm_medium=referral) | ≥2.3% | 0.16x | 尊享更低倍率，更划算（Claude【kiro】日卡） | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/w2api) |
-| 104 | [pulseaifyAPI](https://pulseaify.com/register?aff=7GQZFHFU57YC&utm_source=tokenplus.app&utm_medium=referral) | 2.4% | 0.16x | 95%缓存kiro渠道的claude，价格便宜，略降智，但用于开发任务没问题（Claude kiro【95缓】） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/pulseaify) |
-| 105 | [Token-AI](https://tken.lol/sign-up?aff=xIbR&utm_source=tokenplus.app&utm_medium=referral) | 2.5% | 0.25x（站内基价是官方的 13.3333 倍） | Claude-krio高缓 · Sonnet 4.6 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/token-ai) |
-| 106 | [小流云 API](https://ai.xlyun.pro/sign-up?aff=8RTa&utm_source=tokenplus.app&utm_medium=referral) | 2.5% | 1x（站内基价是官方的 0.166667 倍） | Claude · [kiro量] · Sonnet 4.6 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/xlyun) |
-| 107 | [Tokence API](https://ai.tokence.co/register?aff=w1Vh&utm_source=tokenplus.app&utm_medium=referral) | 2.5% | 0.17x | AWSQ逆向线路，可用于蒸馏。（Claude AWS Quick） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/tokence) |
-| 108 | [8sToken](https://8stoken.com/sign-up?aff=balV&utm_source=tokenplus.app&utm_medium=referral) | 2.6% | 0.18x | kiro稳定组 高缓 原版无优化（Claude-kiro满缓存） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/8stoken) |
-| 109 | [CDA](https://api.cheapdirectapi.asia/register?aff=U7H5QM6JEJFW&utm_source=tokenplus.app&utm_medium=referral) | ≥2.8% | 1x | 每日共享额度 356；30 个自然日；额度按日发放、非一次性到账、不跨日结转（Claude 月卡 ¥1999） | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/cheapdirectapi) |
-| 110 | [PawsAI](https://ai.furry.edu.gr?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.6x（站内基价是官方的 0.333333 倍） | K反代 · Opus 4.1 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/pawsai) |
-| 111 | [ZeroCode](https://zerocode.sbs?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | claude逆向分组（claude逆向） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/zerocode) |
-| 112 | [DDTokens](https://ddtnew.com?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro3 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ddtokens) |
-| 113 | [ToolCode](https://toolcode.cc/register?aff=8DKXYRDVMFGA&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 羊毛渠道，且用且珍惜，随时拉闸，智商自测，仅支持haiku，opus，sonnet 5.5模型（CC-超值特惠） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/toolcode) |
-| 114 | [ClauqeAI](https://api.clauqe.ai/register?aff=D64VW2KFAC3P&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 1M上下文 高缓存 性价比高（👻 Cluade - Kiro高缓） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/clauqeai) |
-| 115 | [Neko TeaParty·喵茶会](https://api.nktp.top?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 外包特价，有降智风险（claude 特惠） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/api-nktp-top) |
-| 116 | [优兔 API](https://api.you2api.com/register?aff=35423JGNRJHF&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro逆向！智商比纯血略低，超低的价格。（Kiro-逆向） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/you2api) |
-| 117 | [Butcodex](https://api.butcodex.com/sign-up?aff=DeNS&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro高智商99缓-禁蒸馏（claude「kiro」） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/butcodex) |
-| 118 | [Geili API](https://sub.geiliapi.com/register?aff=UWUF476B8D4H&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | kiro 渠道，高缓存，极致性价比！（CC-Kiro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/geiliapi) |
-| 119 | [Penguin Api](https://api.penguinsaichat.dpdns.org?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 新渠道（cc） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/penguin) |
-| 120 | [小白-API](https://xiaobai-api.top?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 【福利低价】kiro版claude模型，高性价比！（[福利]Claude-kiro号） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xiaobai) |
-| 121 | [万模API](https://wanmoapi.com?aff=XXUd&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | kiro渠道（claude_kiro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/wanmoapi-com) |
-| 122 | [x-llm](https://x-llm.net?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 尽量长期供应，稳定性90%左右（Claude-kiro-特价） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/x-llm) |
-| 123 | [OpenToken](https://opentk.ai/register?aff=JD8CEXJXB4VW&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/opentoken) |
-| 124 | [ROOTFLOW](https://rootflowai.com?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro Pro 号池 高峰期阻塞严重（Claude Kiro 特惠） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/rootflow) |
-| 125 | [WanAPIs](https://api.wanapis.com?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Claude Kiro 反代 · 仅 Claude 系列（claude kiro反代 0.2倍率） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/wanapis) |
-| 126 | [MFAPI](https://mfttai.com?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro Claude 系列模型（Kiro） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/mfapi) |
-| 127 | [CheapRouter](https://cheaprouter.cc/register?ref=3642A1B48B64&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | AWS Quick 企业号 高缓（Claude福利分组） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/cheaprouter) |
-| 128 | [StarAI](https://starlinkaisite.com/register?aff=qip1&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 流口水-kiro企业速刷号-用前自测（claude[kiro渠道]） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/starai) |
-| 129 | [火神AI](https://huoshenai.com/register?aff=R66VQGDZN2YH&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Quicjly claude渠道，且用且珍惜。随时会没（【限时】Claude） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/huoshenai-com) |
-| 130 | [RamoFio](https://ramofio.com/register?aff=5d2Z&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro3 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ramofio) |
-| 131 | [云舟API](https://www.yunzhouapi.com/register?aff=9opn&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 非满血，基础使用（Claude-Kiro【稳定】） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/yunzhouapi) |
-| 132 | [dadakeji](https://api.dadakeji.com?utm_source=tokenplus.app&utm_medium=referral) | 3.0% | 2x | claude 模型，fable5映射opus5（Kiro高缓） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/dadakeji) |
-| 133 | [无限星河](https://infistar.ai?utm_source=tokenplus.app&utm_medium=referral) | 3.2% | 0.214286x | KIRO-N | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/infistar-ai) |
-| 134 | [卡皮巴拉API](https://kapibala.asia?utm_source=tokenplus.app&utm_medium=referral) | 3.2% | 0.6x（站内基价是官方的 1.2 倍） | kiro · Opus 4.5 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/kapibala) |
-| 135 | [FlashCoding](https://flashcoding.ai/register?aff=PAUAX5TGJHGU&utm_source=tokenplus.app&utm_medium=referral) | 3.3% | 0.22x | kiro高智商（测试） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/flashcoding) |
-| 136 | [FlowBridge](https://api.shxyinfo.top?utm_source=tokenplus.app&utm_medium=referral) | 3.4% | 0.23x | 用不了用正价（cc kiro超低） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/flowbridge) |
-| 137 | [NoMiss API](https://nomissapi.top?utm_source=tokenplus.app&utm_medium=referral) | 3.4% | 0.23x | cc优惠分组（claude-优惠） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/nomiss) |
-| 138 | [二狗 API](https://ergouapi.com?utm_source=tokenplus.app&utm_medium=referral) | 3.4% | 0.175x（站内基价是官方的 1.33333 倍） | 混合逆向-Claude · Sonnet 4.6 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ergou) |
-| 139 | [CCSub](https://www.ccsub.net/zh?utm_source=tokenplus.app&utm_medium=referral) | ≥3.6% | 1x | 资深高频用户、中大型工作室（企业版 · Haiku 4.5） | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ccsub) |
-| 140 | [天枢](https://tian-shu.org/sign-up?aff=aYpx&utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | Claude 全系列（Fable、Opus、Sonnet、Haiku）· Kiro 反代 · 不限制客户端 · 按 token 计费（claude-kiro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/tianshu) |
-| 141 | [AIMZ](https://mzlone.top/sign-up?aff=QzNd&utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | Claude 高质量逆向分组渠道（claude 混合渠道（1）） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aimz) |
-| 142 | [八戒API](https://bajie-api.com/sign-up?aff=vO9U&utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | cc-kiro | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/bajie) |
-| 143 | [LingxiCode](https://new.050602.xyz?utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | Kiro，可用于CC和第三方，带缓存，无F（Claude 逆向） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/lingxicode) |
-| 144 | [AI_CLI](https://aicli.qzz.io?utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | Claude ，kiro逆向渠道（claude-kiro） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aicli-qzz) |
-| 145 | [SSN AI云](https://ssnaiyun.com?utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | 外接！krio渠道（CC krio） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ssnaiyun) |
-| 146 | [CybertruckAI](https://cybertruckai.top?utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | ✨【Claude】-【福利】-【0.25 倍率】 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/cybertruckai) |
-| 147 | [模方](https://api.modelscube.com?utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | CC-quick 特渠  限时羊毛 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/modelscube) |
-| 148 | [77code](https://77code.cn/register?aff=kMye&utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | 低缓(35缓)低倍率分组也不酱汁（cc-低缓） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/77code) |
-| 149 | [COOL AI](https://api.kamengph.com/register?aff=xlCt&utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | claude-kiro 高并发，不包智商（Claude kiro 99高并发） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/kamengph) |
-| 150 | [大wang](https://api.wanfeng.me/register?aff=MWTRKPFY2L4Y&utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | claude-krio满血 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/wanfeng) |
-| 151 | [CodeRelay](https://coderelay.cn?utm_source=tokenplus.app&utm_medium=referral) | 3.8% | 0.26x | 稳定调用Opus5.5（Claude-Awsq/B） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/coderelay) |
-| 152 | [Claude Agent](https://claudeagent.com.cn?utm_source=tokenplus.app&utm_medium=referral) | 3.9% | 0.8x（站内基价是官方的 0.333333 倍） | claude官转 · Opus 4.1 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/claudeagent) |
-| 153 | [Easy88AI](https://api.easy88ai.com/register?aff=E03b&utm_source=tokenplus.app&utm_medium=referral) | 4.0% | 0.04x | CC-Kiro-90缓存 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/easy88ai) |
-| 154 | [TTFlows](https://api.ttflows.com/register?aff=NPRRSSHETTSK&utm_source=tokenplus.app&utm_medium=referral) | 4.1% | 0.28x | cc渠道水很深，注意自测接受再用，外接渠道尽量维护（cc-kiro三方） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ttflows) |
-| 155 | [不眠API](https://www.bumianapi.top/register?aff=uJNM&utm_source=tokenplus.app&utm_medium=referral) | 4.1% | 0.28x | 正价Prower号，0注入，高智商（正价-kiro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/bumianapi) |
-| 156 | [云枢API](https://ai.chaozhi.chat/register?aff=22B8G9GGZW3Y&utm_source=tokenplus.app&utm_medium=referral) | ≥4.3% | 1x | 1倍率专属分组--个人开发者渠道(联系管理员购买) 适合超重度用户使用 没有日限额和周限额，原价0.45一刀，此订阅等同0.29一刀 $6500/月（claude-max2） | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/chaozhi) |
-| 157 | [AILink](https://linkai.shop/register?aff=FPH3M66P57KY&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | 逆向（Claude kiro 90缓存） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/linkai) |
-| 158 | [MoreCode](https://api.morecode.top?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 1x | Claude特价渠道，来自Kiro，不带缓存，速度一般，但依旧是Claude模型不容小觑！如果需要缓存可以使用claude-sonnet-4-6-T2（Claude kiro（-T 无缓存）） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/morecode) |
-| 159 | [DawCode](https://dawclaudecode.com?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】（cc-tehui） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dawcode) |
-| 160 | [Guyscode](https://www.guyscode.com/register?aff=RU42N56E3G5Z&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | 高缓 KIRO 分组（claude_KIRO） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/guyscode) |
-| 161 | [NEXAXIS](https://nexaxis.ai?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | Claude_Kiro逆向（Claude_Kiro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/nexaxis) |
-| 162 | [OH LAO](https://ohlaoai.com?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | kiro账号池（KIRO 企业版） | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/ohlao) |
+| 94 | [OH LAO](https://ohlaoai.com?utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | 智商高，非KIRO。不一定能开多久（CC-活动组） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ohlao) |
+| 95 | [SaTuoAPI](https://satuoapi.online/sign-up?aff=beZ0&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | Claude Kiro · 高缓存 · Fable为映射（Claude Kiro Free） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/satuoapi) |
+| 96 | [9K视界](https://api.9ksj.com/register?aff=DLLWT8MC2EQ8&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | 极速代码推理（Claude-4.6极速） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/9ksj) |
+| 97 | [aogproxy.cc](https://api.aogproxy.cc/register?aff=TSARLHG6YYKE&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | 本渠道为 kiro反代，不支持fable5（kiro 1x 90%高缓存版本） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aogproxy) |
+| 98 | [cfa426.com](https://cfa426.com/register?aff=eLI3&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | claude-kiro0.12 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/cfa426) |
+| 99 | [Yunsuisui中转](https://api.yunsuisui.top/register?aff=UQUY27UNAHYY&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | 先测后用,又纯又稳定（CC015-Kiro特惠） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/yunsuisui) |
+| 100 | [MX-AI](https://mxzzz.xyz/register?aff=SiKd&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | 普通Kiro 80-90缓存左右 价格最低 支持全客户端！（Claude-krio-反代） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/mx-ai) |
+| 101 | [Vexlune Hub](https://hub.vexlune.com/register?aff=ZHHJZSCHSVBS&utm_source=tokenplus.app&utm_medium=referral) | 2.2% | 0.15x | Claude Kiro福利分组，此分组不保证可用性。（Claude 福利） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/vexlune) |
+| 102 | [Dmxcode](https://kuai.dmxcode.com?utm_source=tokenplus.app&utm_medium=referral) | 2.3% | 0.15x | 逆向渠道（按量-cc-krio-有缓存） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dmxcode) |
+| 103 | [Sum API](https://api.codexing.cn/sign-up?aff=hFXh&utm_source=tokenplus.app&utm_medium=referral) | 2.3% | 0.4x | 限时福利，带缓存，Kiro逆向（ClaudeCode Kiro-1） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/sum-api) |
+| 104 | [w2api](https://w2api.xyz/register?aff=ZDY4DEHDTQU7&utm_source=tokenplus.app&utm_medium=referral) | ≥2.3% | 0.16x | 尊享更低倍率，更划算（Claude【kiro】日卡） | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/w2api) |
+| 105 | [pulseaifyAPI](https://pulseaify.com/register?aff=7GQZFHFU57YC&utm_source=tokenplus.app&utm_medium=referral) | 2.4% | 0.16x | 95%缓存kiro渠道的claude，价格便宜，略降智，但用于开发任务没问题（Claude kiro【95缓】） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/pulseaify) |
+| 106 | [Token-AI](https://tken.lol/sign-up?aff=xIbR&utm_source=tokenplus.app&utm_medium=referral) | 2.5% | 0.25x（站内基价是官方的 13.3333 倍） | Claude-krio高缓 · Sonnet 4.6 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/token-ai) |
+| 107 | [小流云 API](https://ai.xlyun.pro/sign-up?aff=8RTa&utm_source=tokenplus.app&utm_medium=referral) | 2.5% | 1x（站内基价是官方的 0.166667 倍） | Claude · [kiro量] · Sonnet 4.6 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/xlyun) |
+| 108 | [Tokence API](https://ai.tokence.co/register?aff=w1Vh&utm_source=tokenplus.app&utm_medium=referral) | 2.5% | 0.17x | AWSQ逆向线路，可用于蒸馏。（Claude AWS Quick） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/tokence) |
+| 109 | [8sToken](https://8stoken.com/sign-up?aff=balV&utm_source=tokenplus.app&utm_medium=referral) | 2.6% | 0.18x | kiro稳定组 高缓 原版无优化（Claude-kiro满缓存） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/8stoken) |
+| 110 | [CDA](https://api.cheapdirectapi.asia/register?aff=U7H5QM6JEJFW&utm_source=tokenplus.app&utm_medium=referral) | ≥2.8% | 1x | 每日共享额度 356；30 个自然日；额度按日发放、非一次性到账、不跨日结转（Claude 月卡 ¥1999） | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/cheapdirectapi) |
+| 111 | [PawsAI](https://ai.furry.edu.gr?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.6x（站内基价是官方的 0.333333 倍） | K反代 · Opus 4.1 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/pawsai) |
+| 112 | [ZeroCode](https://zerocode.sbs?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | claude逆向分组（claude逆向） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/zerocode) |
+| 113 | [DDTokens](https://ddtnew.com?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro3 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ddtokens) |
+| 114 | [ToolCode](https://toolcode.cc/register?aff=8DKXYRDVMFGA&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 羊毛渠道，且用且珍惜，随时拉闸，智商自测，仅支持haiku，opus，sonnet 5.5模型（CC-超值特惠） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/toolcode) |
+| 115 | [ClauqeAI](https://api.clauqe.ai/register?aff=D64VW2KFAC3P&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 1M上下文 高缓存 性价比高（👻 Cluade - Kiro高缓） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/clauqeai) |
+| 116 | [Neko TeaParty·喵茶会](https://api.nktp.top?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 外包特价，有降智风险（claude 特惠） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/api-nktp-top) |
+| 117 | [优兔 API](https://api.you2api.com/register?aff=35423JGNRJHF&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro逆向！智商比纯血略低，超低的价格。（Kiro-逆向） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/you2api) |
+| 118 | [Butcodex](https://api.butcodex.com/sign-up?aff=DeNS&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro高智商99缓-禁蒸馏（claude「kiro」） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/butcodex) |
+| 119 | [Geili API](https://sub.geiliapi.com/register?aff=UWUF476B8D4H&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | kiro 渠道，高缓存，极致性价比！（CC-Kiro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/geiliapi) |
+| 120 | [Penguin Api](https://api.penguinsaichat.dpdns.org?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 新渠道（cc） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/penguin) |
+| 121 | [小白-API](https://xiaobai-api.top?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 【福利低价】kiro版claude模型，高性价比！（[福利]Claude-kiro号） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xiaobai) |
+| 122 | [万模API](https://wanmoapi.com?aff=XXUd&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | kiro渠道（claude_kiro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/wanmoapi-com) |
+| 123 | [x-llm](https://x-llm.net?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 尽量长期供应，稳定性90%左右（Claude-kiro-特价） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/x-llm) |
+| 124 | [OpenToken](https://opentk.ai/register?aff=JD8CEXJXB4VW&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/opentoken) |
+| 125 | [ROOTFLOW](https://rootflowai.com?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro Pro 号池 高峰期阻塞严重（Claude Kiro 特惠） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/rootflow) |
+| 126 | [WanAPIs](https://api.wanapis.com?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Claude Kiro 反代 · 仅 Claude 系列（claude kiro反代 0.2倍率） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/wanapis) |
+| 127 | [MFAPI](https://mfttai.com?utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro Claude 系列模型（Kiro） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/mfapi) |
+| 128 | [CheapRouter](https://cheaprouter.cc/register?ref=3642A1B48B64&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | AWS Quick 企业号 高缓（Claude福利分组） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/cheaprouter) |
+| 129 | [StarAI](https://starlinkaisite.com/register?aff=qip1&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 流口水-kiro企业速刷号-用前自测（claude[kiro渠道]） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/starai) |
+| 130 | [火神AI](https://huoshenai.com/register?aff=R66VQGDZN2YH&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Quicjly claude渠道，且用且珍惜。随时会没（【限时】Claude） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/huoshenai-com) |
+| 131 | [RamoFio](https://ramofio.com/register?aff=5d2Z&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | Kiro3 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ramofio) |
+| 132 | [云舟API](https://www.yunzhouapi.com/register?aff=9opn&utm_source=tokenplus.app&utm_medium=referral) | 2.9% | 0.2x | 非满血，基础使用（Claude-Kiro【稳定】） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/yunzhouapi) |
+| 133 | [dadakeji](https://api.dadakeji.com?utm_source=tokenplus.app&utm_medium=referral) | 3.0% | 2x | claude 模型，fable5映射opus5（Kiro高缓） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/dadakeji) |
+| 134 | [无限星河](https://infistar.ai?utm_source=tokenplus.app&utm_medium=referral) | 3.2% | 0.214286x | KIRO-N | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/infistar-ai) |
+| 135 | [卡皮巴拉API](https://kapibala.asia?utm_source=tokenplus.app&utm_medium=referral) | 3.2% | 0.6x（站内基价是官方的 1.2 倍） | kiro · Opus 4.5 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/kapibala) |
+| 136 | [FlashCoding](https://flashcoding.ai/register?aff=PAUAX5TGJHGU&utm_source=tokenplus.app&utm_medium=referral) | 3.3% | 0.22x | kiro高智商（测试） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/flashcoding) |
+| 137 | [FlowBridge](https://api.shxyinfo.top?utm_source=tokenplus.app&utm_medium=referral) | 3.4% | 0.23x | 用不了用正价（cc kiro超低） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/flowbridge) |
+| 138 | [NoMiss API](https://nomissapi.top?utm_source=tokenplus.app&utm_medium=referral) | 3.4% | 0.23x | cc优惠分组（claude-优惠） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/nomiss) |
+| 139 | [二狗 API](https://ergouapi.com?utm_source=tokenplus.app&utm_medium=referral) | 3.4% | 0.175x（站内基价是官方的 1.33333 倍） | 混合逆向-Claude · Sonnet 4.6 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ergou) |
+| 140 | [CCSub](https://www.ccsub.net/zh?utm_source=tokenplus.app&utm_medium=referral) | ≥3.6% | 1x | 资深高频用户、中大型工作室（企业版 · Haiku 4.5） | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ccsub) |
+| 141 | [天枢](https://tian-shu.org/sign-up?aff=aYpx&utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | Claude 全系列（Fable、Opus、Sonnet、Haiku）· Kiro 反代 · 不限制客户端 · 按 token 计费（claude-kiro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/tianshu) |
+| 142 | [AIMZ](https://mzlone.top/sign-up?aff=QzNd&utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | Claude 高质量逆向分组渠道（claude 混合渠道（1）） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aimz) |
+| 143 | [八戒API](https://bajie-api.com/sign-up?aff=vO9U&utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | cc-kiro | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/bajie) |
+| 144 | [LingxiCode](https://new.050602.xyz?utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | Kiro，可用于CC和第三方，带缓存，无F（Claude 逆向） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/lingxicode) |
+| 145 | [AI_CLI](https://aicli.qzz.io?utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | Claude ，kiro逆向渠道（claude-kiro） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aicli-qzz) |
+| 146 | [SSN AI云](https://ssnaiyun.com?utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | 外接！krio渠道（CC krio） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ssnaiyun) |
+| 147 | [CybertruckAI](https://cybertruckai.top?utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | ✨【Claude】-【福利】-【0.25 倍率】 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/cybertruckai) |
+| 148 | [模方](https://api.modelscube.com?utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | CC-quick 特渠  限时羊毛 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/modelscube) |
+| 149 | [77code](https://77code.cn/register?aff=kMye&utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | 低缓(35缓)低倍率分组也不酱汁（cc-低缓） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/77code) |
+| 150 | [COOL AI](https://api.kamengph.com/register?aff=xlCt&utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | claude-kiro 高并发，不包智商（Claude kiro 99高并发） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/kamengph) |
+| 151 | [大wang](https://api.wanfeng.me/register?aff=MWTRKPFY2L4Y&utm_source=tokenplus.app&utm_medium=referral) | 3.7% | 0.25x | claude-krio满血 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/wanfeng) |
+| 152 | [CodeRelay](https://coderelay.cn?utm_source=tokenplus.app&utm_medium=referral) | 3.8% | 0.26x | 稳定调用Opus5.5（Claude-Awsq/B） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/coderelay) |
+| 153 | [Claude Agent](https://claudeagent.com.cn?utm_source=tokenplus.app&utm_medium=referral) | 3.9% | 0.8x（站内基价是官方的 0.333333 倍） | claude官转 · Opus 4.1 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/claudeagent) |
+| 154 | [Easy88AI](https://api.easy88ai.com/register?aff=E03b&utm_source=tokenplus.app&utm_medium=referral) | 4.0% | 0.04x | CC-Kiro-90缓存 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/easy88ai) |
+| 155 | [TTFlows](https://api.ttflows.com/register?aff=NPRRSSHETTSK&utm_source=tokenplus.app&utm_medium=referral) | 4.1% | 0.28x | cc渠道水很深，注意自测接受再用，外接渠道尽量维护（cc-kiro三方） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ttflows) |
+| 156 | [不眠API](https://www.bumianapi.top/register?aff=uJNM&utm_source=tokenplus.app&utm_medium=referral) | 4.1% | 0.28x | 正价Prower号，0注入，高智商（正价-kiro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/bumianapi) |
+| 157 | [云枢API](https://ai.chaozhi.chat/register?aff=22B8G9GGZW3Y&utm_source=tokenplus.app&utm_medium=referral) | ≥4.3% | 1x | 1倍率专属分组--个人开发者渠道(联系管理员购买) 适合超重度用户使用 没有日限额和周限额，原价0.45一刀，此订阅等同0.29一刀 $6500/月（claude-max2） | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/chaozhi) |
+| 158 | [AILink](https://linkai.shop/register?aff=FPH3M66P57KY&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | 逆向（Claude kiro 90缓存） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/linkai) |
+| 159 | [MoreCode](https://api.morecode.top?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 1x | Claude特价渠道，来自Kiro，不带缓存，速度一般，但依旧是Claude模型不容小觑！如果需要缓存可以使用claude-sonnet-4-6-T2（Claude kiro（-T 无缓存）） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/morecode) |
+| 160 | [DawCode](https://dawclaudecode.com?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】（cc-tehui） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dawcode) |
+| 161 | [Guyscode](https://www.guyscode.com/register?aff=RU42N56E3G5Z&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | 高缓 KIRO 分组（claude_KIRO） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/guyscode) |
+| 162 | [NEXAXIS](https://nexaxis.ai?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | Claude_Kiro逆向（Claude_Kiro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/nexaxis) |
 | 163 | [PuLuAI中转](https://www.puluai.com/register?aff=NKJXRA46HV9X&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | Claude-Anthropic-Kior | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/puluai) |
 | 164 | [钟意](https://zhiyuanapis.top?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | 稳定，高缓存 智商在线（Claude-Kiro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/zhiyuan) |
 | 165 | [宅恋](https://az.zlapi.vip?aff=gFEs&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | kiro渠道claude（潜溪kiro按量） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/zhailian) |
@@ -341,108 +341,107 @@
 | 320 | [Dog API](https://www.dogapi.shop?utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | Claude专用（CCMAX） | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/dogapi) |
 | 321 | [大图锤api](https://datuchui.com/register?aff=KSWe&utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | ccmax | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/datuchui) |
 | 322 | [汇准API](https://token.hzhun.com/register?aff=jJZZ&utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | Default group（default） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/hzhun) |
-| 323 | [圣诞老人AI](https://santaa.ai/register?aff=ADH2SSVJTL8Y&utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | Claude-Kiro 高缓存 | 按量 | 2026-11-27 | [详情](https://www.tokenplus.app/s/santaa) |
-| 324 | [不烧心](https://www.shaoxinapi.com/register?aff=MF7NF22L284P&utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | Claude Fable 系列（claude-fable） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/shaoxinapi) |
-| 325 | [ePhone AI](https://platform.ephone.ai?utm_source=tokenplus.app&utm_medium=referral) | 15% | 0.15x | Claude-混合 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ephone) |
-| 326 | [GPTeam](https://gpteamservices.com?utm_source=tokenplus.app&utm_medium=referral) | 15% | 0.15x | Claude Code MAX 订阅号池资源分组，🈲蒸馏！！！（CC-MAX） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/gpteam) |
-| 327 | [ModelPod](https://modelpod.me/register?aff=7ZZX&utm_source=tokenplus.app&utm_medium=referral) | 15% | 0.15x | default | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/modelpod) |
-| 328 | [万法AI](https://wanfaai.com?utm_source=tokenplus.app&utm_medium=referral) | 16% | 1.1x | 保留官方Claude Code原生system、tools、messages与工作流，零追加隐藏提示词，零删改原生请求（CC-MAX 0注入） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/wanfa) |
-| 329 | [LMU AI · 灵眸](https://api.lmuai.ai?utm_source=tokenplus.app&utm_medium=referral) | ≥16% | 2.4x | Claude-PRO 超值套餐，AWS 渠道，不限制日用量。周额度 $1600，月额度 $4350，有效期 30 天。支持 CC、OpenClaw、Hermes 等客户端。倍率 2.4x，折算汇率 1.11元人民币 = 1美元额度。（【月卡】C-PRO 旗舰版） | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/lmuai) |
-| 330 | [猫咪魔法](https://api.aicatstudios.com?utm_source=tokenplus.app&utm_medium=referral) | 17% | 1.15x | 官方账号满血cc，只可用于 claude code（Claude Max分组） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aicat) |
-| 331 | [Best Codex](https://api.bestcodex.xyz?utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | 适合对质量、稳定性和复杂任务表现有更高要求的用户，长文档、深度分析、代码处理、正式工作流表现更完整，推荐作为主力分组使用。（Claude 纯血｜稳定旗舰｜1.2x（推荐）） | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/bestcodex) |
-| 332 | [DasuAPI](https://dasuapi.com?utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | ccmax | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/dasuapi) |
-| 333 | [Token API](https://token.xn--cjz.space?utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | 不可蒸馏、破限      智商自测，纯纯纯（Claude MAX 1.2×） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/tokenapicjz) |
-| 334 | [ConanRelay API](https://conanrelay.com/sign-up?aff=R5aN&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | 仅官方客户端使用（CC max特惠倍率） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/tangseng) |
-| 335 | [MonkingAI](https://www.monking.ai/register?aff=dGzK&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | 独立于活动分组的max账号号池，只为求稳（Claudecode-求稳分组） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/monking-ai) |
-| 336 | [真的AI](https://zhende.ai/register?aff=BUYJRMB5LSAT&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | Claude 自建  禁止蒸馏 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aiapis) |
-| 337 | [米 Token](https://metoken.cc/register?aff=4Yfj&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | ccmax自营速刷号池-仅官方客户端 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/metoken) |
-| 338 | [BigModel](https://www.bigmodel.ltd/register?aff=uBpF&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | Claude-Max | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/bigmodel) |
-| 339 | [Code0.ai](https://console.code0.ai/register?aff=Sa4w&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | 微注入ccmax | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/code0) |
-| 340 | [QuickRouter](https://quickrouter.ai?utm_source=tokenplus.app&utm_medium=referral) | 18% | 0.17648x | 特价Claude Code | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/quickrouter) |
-| 341 | [OfApp.cn](https://api.ofapp.cn/register?aff=RRC2V4MHHQ2S&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | ✓ Claude Max ✓ 企业稳定线路 ✓ 微注复签-可蒸馏（Anthropic - Claude Max - 余额计费） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ofapp) |
-| 342 | [AI2Jarvis](https://smallice.xyz/register?aff=NS468SY4CWPA&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | 微注入、不限客户端（Claude-Max-不限制客户端） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/smallice-ai) |
-| 343 | [AICoding](https://aicoding.inc?utm_source=tokenplus.app&utm_medium=referral) | 19% | 0.19x | 新充值：mixed *0.19（Claude · mixed 通道） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aicoding-sh) |
-| 344 | [Vibe-SUBSAPI](https://vibe-subsapi.com/register?aff=ZQYRZH7GF5DH&utm_source=tokenplus.app&utm_medium=referral) | 19% | 1.3x | 微注入增加了防封提示词适合coding（Claude Max微注入） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/vibesubsapi) |
-| 345 | [happyClaw](https://ai.happyclaw.pro/register?aff=9PTZ97LT92ZZ&utm_source=tokenplus.app&utm_medium=referral) | 19% | 1.3x | Claude-Max 满血，智商稳定（Claude Code Max 智商满血号池） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/happyclaw) |
-| 346 | [Luccc API](https://luccc.uk/sign-up?aff=9mCQ&utm_source=tokenplus.app&utm_medium=referral) | 19% | 1.3x | Claude | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/luccc) |
-| 347 | [毛毛虫中转](https://api.mmcapi.cn?utm_source=tokenplus.app&utm_medium=referral) | 19% | 1.3x | 企业级稳定！claude（只准客户端——破甲直接封你号） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/mmcapi) |
-| 348 | [4Router](https://4router.net?utm_source=tokenplus.app&utm_medium=referral) | 19% | 1.3x | 第三方满血Claude(仅限CC)（ClaudeHybrid） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/4router) |
-| 349 | [TimeRoar AI](https://ai.timeroarai.com/register?aff=NBMZRN94K9K8&utm_source=tokenplus.app&utm_medium=referral) | 19% | 1.3x | 满血ccmax（CCMAX-满血） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/timeroarai) |
-| 350 | [LinoRoute](https://linoroute.com/register?aff=kOd4&utm_source=tokenplus.app&utm_medium=referral) | 19% | 0.19412800000000002x | Kiro-Claude-1 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/linoroute) |
-| 351 | [九六数字](https://api.jiu96.com/register?aff=K2B6KNX76PZS&utm_source=tokenplus.app&utm_medium=referral) | 20% | 1x | claude-余额结算（不能用1M） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/jiu96) |
-| 352 | [AutoThink](https://api.autothink.space/register?aff=JB2TKNTPUA2V&utm_source=tokenplus.app&utm_medium=referral) | ≥20% | 1x | 【Max号池】支持Claude模型：claude-fable-5, claude-opus-5, claude-sonnet-5 多次 订阅/续费 套餐，时长累加，订阅1次=1月，2次=2月，以此类推。 支持接入opencode、Claude code、openclaw、Hermes Agent等 订阅套餐一经售出，概不退款，请确认规则后再购买。（Claude Max 160月卡） | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/autothink) |
-| 353 | [小鸡农场付费](https://api.68886868.xyz?utm_source=tokenplus.app&utm_medium=referral) | 20% | 1.35x | cc（cc-max） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xiaoji) |
-| 354 | [AI Tokens Flux](https://aitokensflux.com?utm_source=tokenplus.app&utm_medium=referral) | 20% | 1.5x（站内基价是官方的 0.9 倍） | claude · Opus 4.1 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ai-tokens-flux) |
-| 355 | [Primordial AI](https://www.primoraihub.com?utm_source=tokenplus.app&utm_medium=referral) | 20% | 1x（站内基价是官方的 0.2 倍） | default · Sonnet 4.6 | 按量 | 2026-11-26 | [详情](https://www.tokenplus.app/s/primordial) |
-| 356 | [Zashmodel](https://zashmodel.com/register?aff=Lgy0&utm_source=tokenplus.app&utm_medium=referral) | 20% | 0.2x | claude-steady | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/zashmodel) |
-| 357 | [ApiPorter](https://apiporter.com?utm_source=tokenplus.app&utm_medium=referral) | 21% | 1.4x | Claude优惠分组（不稳定）（Claude_flex） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/apiporter) |
-| 358 | [拓扑API](https://api.toporeduce.cn/register?aff=8hTS&utm_source=tokenplus.app&utm_medium=referral) | 21% | 0.2x | 纯Max号池 90缓存 可外接 官方2折 优惠80%（Claude-Max） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/toporeduce) |
-| 359 | [ModelFlare](https://modelflare.dev/sign-in?aff=CIEA&utm_source=tokenplus.app&utm_medium=referral) | ≥21% | 0.25x | US$1,800 usage quota over 28 days, issued as US$450 every 7 days.（US$1,499.99 · Modelflare 28-Day Subscription · claude-award） | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/modelflare) |
-| 360 | [云卡卡](https://api.168box.xyz/register?aff=JZRDBUE2PBRN&utm_source=tokenplus.app&utm_medium=referral) | 21% | 1.6x | Claude max 满血（cc-max） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/168box) |
-| 361 | [猪猪 API](https://kpzhu.com?utm_source=tokenplus.app&utm_medium=referral) | 21% | 0.2x | 不问来源，过各种检测，支持思维链（Claude code 特惠满分过检） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/kpzhu) |
-| 362 | [极客API](https://xckjj.com?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | Claude官转特惠分组 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xckjj-com) |
-| 363 | [RelayNest](https://relaynest.top/register?aff=VU695823BVRY&utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | claude code专用，缓存高（ccmax） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/relaynest) |
-| 364 | [YKH.AI](https://api.ykh.ai/sign-up?aff=rGJe&utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | 不限制客户端（CC-Max号池） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ykhai) |
-| 365 | [DuckCoding](https://www.duckcoding.ai?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | Self-built subscription account pool with Max subscription of $200, fully functional, Exclusively for Claude Code（Claude Code专用） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/duckcoding) |
-| 366 | [Aivoza](https://aivoza.com?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | 「CCMAX」Claude | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aivoza) |
-| 367 | [LinkFree](https://linkfree.cc/register?aff=A2BHKA28THCG&utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | Coding（Claude Max - 生产力） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/linkfree) |
-| 368 | [Omgt API](https://newapi.omgteam.me?utm_source=tokenplus.app&utm_medium=referral) | 22% | 3x | claude100%max（claude官转） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/omgt) |
-| 369 | [beara](https://api.beara.top?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | max号池，cctest测试满分，智力满分，目前量小，量大提前联系。（Claude 原生） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/api-beara-top) |
-| 370 | [赔钱Code](https://pqcode.one?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | Claude 满血（Claude） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/pqcode) |
-| 371 | [AI Chat](https://chat.ekti.cc?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | Claude max（claude-max） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ai-chat) |
-| 372 | [ChunXue API](https://www.chunxueapi.com?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | 正价Max订阅池,禁蒸馏,禁破限,发现封号不退款，0注入现签（Claude Max） | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/chunxue-api) |
-| 373 | [Logits Token](https://logitstoken.com/register?aff=ptVt&utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | cc内接（CC Max满血号池(官方客户端)） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/logitstoken) |
-| 374 | [新思路Ai](https://xinsiluai.com/register?aff=LDR5EZN37G42&utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | claude-kiro分组 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xinsilu) |
-| 375 | [HolySheep AI](https://www.holysheep.cn/pricing?utm_source=tokenplus.app&utm_medium=referral) | ≥23% | 1x | LLM 套餐 · 企业版 | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/holysheep) |
-| 376 | [SudoCode](https://sudocode.chat?utm_source=tokenplus.app&utm_medium=referral) | 24% | 1.6x | CC-MAX 稳定分组，高可用（CC-MAX稳定） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/sudocode) |
-| 377 | [Zivv API](https://zivv.pro?utm_source=tokenplus.app&utm_medium=referral) | 24% | 1.6x | Claude MAX 自研号池，限制【Claude code,Claude Desktop 使用】 不可蒸馏（Claude MAX） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/zivv) |
-| 378 | [Doro Ai](https://doro.lat?utm_source=tokenplus.app&utm_medium=referral) | 24% | 1.6x | claude官方max订阅纯血渠道,只能在cc cli 或 vs cc中使用（claude max） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/doro) |
-| 379 | [科技狐API](https://xiaohuliapi.pw/register?aff=6B2Q&utm_source=tokenplus.app&utm_medium=referral) | 24% | 2x | 满血高缓｜官方 Max 订阅通道，仅支持 Claude Code 使用，禁止破限，比较稳定（Claude-max） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xiaohuliapi) |
-| 380 | [客栈 AI](https://kezhanai.com?utm_source=tokenplus.app&utm_medium=referral) | 24% | 0.23529411764705885x | claude（ccmax） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/kuapi) |
-| 381 | [hao.ai](https://hao.ai/r/K8N8Q7A1?utm_source=tokenplus.app&utm_medium=referral) | 24% | 0.24x | Anthropic · 2.4 折 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/haoai) |
-| 382 | [ccgo](https://www.ccgoai.com/register?aff=AS5ZA95UGP3Q&utm_source=tokenplus.app&utm_medium=referral) | 24% | 1.65x | 限制Claude code/VS code客户端（CC MAX满血号池 限制客户端） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ccgo) |
-| 383 | [SchylerAI小栈](https://api.schyler.top/register?aff=DD2LYU38KVRE&utm_source=tokenplus.app&utm_medium=referral) | 26% | 1.8x | Claude-Max-满血 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/schyler) |
-| 384 | [大耳朵胡图图中转站](https://bighututu.me?utm_source=tokenplus.app&utm_medium=referral) | ≥26% | 1x | Claude 模型分组：Opus / Sonnet / Haiku / Fable 系列（claude系列模型） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/bighututu) |
-| 385 | [StarLink API](https://sub.chancexj.com/register?aff=NX3DTX4FXNDT&utm_source=tokenplus.app&utm_medium=referral) | 27% | 1.8x | 纯血CCMax可外接，有防封提示词，官方订阅（claude max 分组） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/starlink) |
-| 386 | [BUZZ](https://buzzai.cc/register?aff=TE04gvVj&utm_source=tokenplus.app&utm_medium=referral) | 27% | 0.27x | Claude-Corp | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/buzz) |
-| 387 | [Api.Airforce](https://api.airforce?utm_source=tokenplus.app&utm_medium=referral) | 29% | 1x（站内基价是官方的 0.289 倍） | 按量付费 · Fable 5.1 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/api-airforce) |
-| 388 | [MikuAPI](https://mikuapi.org?aff=3GUE245XYWPD&utm_source=tokenplus.app&utm_medium=referral) | 29% | 2x | Claude-Max逆向 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/mikuapi) |
-| 389 | [jcode](https://jcode.one?utm_source=tokenplus.app&utm_medium=referral) | 29% | 2x | 桌面端也可以使用此渠道（claude-max-可外接） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/jcode) |
-| 390 | [OneHop](https://onehop.ai/invite/U987JK?utm_source=tokenplus.app&utm_medium=referral) | 30% | 0.3x | Claude · 70% OFF | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/onehop) |
-| 391 | [CC Router](https://ccrouter.ai?utm_source=tokenplus.app&utm_medium=referral) | 31% | 2x | 仅限CC客户端，不接三方客户端（自营Max号池现签0注入） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ccrouter) |
-| 392 | [API GetEzClaw](https://api.getezclaw.com?utm_source=tokenplus.app&utm_medium=referral) | 33% | 15x | Claude 專用（claude） | 按量 | 2026-11-24 | [详情](https://www.tokenplus.app/s/api-getezclaw) |
-| 393 | [OneNode API](https://www.onenode.space?utm_source=tokenplus.app&utm_medium=referral) | 33% | 1x（站内基价是官方的 0.6 倍） | default · Fable 5 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/onenode-api) |
-| 394 | [HohoAI](https://hohocode.ai?utm_source=tokenplus.app&utm_medium=referral) | 34% | 1x（站内基价是官方的 0.333 倍） | default · Sonnet 4.6 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/hohoai) |
-| 395 | [XycAi](https://xyc.ai/register?aff=2E2c&utm_source=tokenplus.app&utm_medium=referral) | 35% | 0.35x | 2.7倍率、官方满血、官方母号、无任何限制、全模型长上下文、图片、搜索、适合大项目开发主要生产力（实测100+小时长任务存活以及26万个文件的前端任务几分钟到达）（Claude 企业版） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xycai) |
-| 396 | [APIHopper](https://apihopper.com/register?aff=doUs&utm_source=tokenplus.app&utm_medium=referral) | 35% | 0.35x | Claude \| Max pool（claude-max） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/apihopper) |
-| 397 | [WMB-AI](https://api.wmbai.com?utm_source=tokenplus.app&utm_medium=referral) | 37% | 0.5x | ClaudeCodeMax官方池稳定性极高（ClaudeMax） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/wmb-ai) |
-| 398 | [LLMAI](https://llmai.dev?utm_source=tokenplus.app&utm_medium=referral) | 40% | 1x（站内基价是官方的 0.4 倍） | Per-Token · Fable 5.1 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/llmai-dev) |
-| 399 | [Latix](https://app.latix.ai/register?aff=XfPi&utm_source=tokenplus.app&utm_medium=referral) | 41% | 0.4x | PR_Low | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/latix) |
-| 400 | [Sublyx](https://api.sublyx.org/register?aff=SQFC9DDCCCN9&utm_source=tokenplus.app&utm_medium=referral) | 47% | 3.5x | ClaudeMax 非华强北 保真 可看号池 可外接 不可蒸馏 不限制客户端 已过大厂测试 微注入 测试好再用（Claude-Max-特惠-企业级） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/sublyx) |
-| 401 | [SudoCode](https://sudocode.us?utm_source=tokenplus.app&utm_medium=referral) | 50% | 3.445x | claude零注入专用（claude 0pi） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/sudocodeus) |
-| 402 | [7470AI基地](https://www.7470.cn/sign-up?aff=HBH4&utm_source=tokenplus.app&utm_medium=referral) | 55% | 1x（站内基价是官方的 3.75 倍） | claude · Opus 5.5 | 按量 | 2026-11-27 | [详情](https://www.tokenplus.app/s/ai7470) |
-| 403 | [Draftworks](https://www.draftworks.dev?utm_source=tokenplus.app&utm_medium=referral) | 60% | 0.6x | Base tier（40% off） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/draftworks) |
-| 404 | [ChatGPT API](https://chatgpt-api.dev?utm_source=tokenplus.app&utm_medium=referral) | 70% | 0.7x | 按量付费 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/chatgpt-api-dev) |
-| 405 | [AIAPI.world](https://aiapi.world?utm_source=tokenplus.app&utm_medium=referral) | 80% | 0.1445x（站内基价是官方的 5.5168 倍） | 全部分组（0.1445x） · Fable 5.1 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aiapiworld) |
-| 406 | [HaryAI](https://haryai.com?utm_source=tokenplus.app&utm_medium=referral) | 80% | 1x | Claude | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/haryai) |
-| 407 | [Poixe AI](https://poixe.com?utm_source=tokenplus.app&utm_medium=referral) | 80% | 0.8x | 平台折扣 8.0 折（Claude 系列） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/poixe) |
-| 408 | [ClaudeAPI](https://apito.ai/zh/?utm_source=tokenplus.app&utm_medium=referral) | 82% | 1x | 默认分组（default） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/claudeapi) |
-| 409 | [BeeRouter](https://beerouter.ai/register?invite=5GZ4X2Y&utm_source=tokenplus.app&utm_medium=referral) | 85% | 0.85x | Claude | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/beerouter) |
-| 410 | [tallius.ai](https://api.tallius.ai?utm_source=tokenplus.app&utm_medium=referral) | 95% | 1x | Premium Trail | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/tallius) |
-| 411 | [EasyRouter](https://easyrouter.io?utm_source=tokenplus.app&utm_medium=referral) | 100% | 1x | default | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/easyrouter) |
-| 412 | [RouterLink](https://routerlink.ai?ref=jQqe1YQj&utm_source=tokenplus.app&utm_medium=referral) | 100% | 1x | WORLD3 Router North America | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/routerlink) |
-| 413 | [AI Router](https://airouter.org?utm_source=tokenplus.app&utm_medium=referral) | 100% | 6.8x | 官方 API 直连（svip） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/airouter-org) |
-| 414 | [AI/ML API](https://aimlapi.com?utm_source=tokenplus.app&utm_medium=referral) | 100% | 1x | Pay As You Go | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aimlapi) |
-| 415 | [LLM Gateway](https://llmgateway.io?utm_source=tokenplus.app&utm_medium=referral) | 105% | 1x | 按量（Credits） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/llm-gateway) |
-| 416 | [TrustedRouter](https://trustedrouter.com?utm_source=tokenplus.app&utm_medium=referral) | 106% | 1x | Prepaid credits | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/trustedrouter) |
-| 417 | [OhMyGPT](https://x.dogenet.win/i/AIICON1A?utm_source=tokenplus.app&utm_medium=referral) | 108% | 1.1x | Standard · Claude | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ohmygpt) |
-| 418 | [大肘子API](https://api.dzzi.ai?utm_source=tokenplus.app&utm_medium=referral) | 118% | 8x | 正价官KEY | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dzzi) |
-| 419 | [青鸟 API](https://bluebirdapi.com/register?aff=IXBu&utm_source=tokenplus.app&utm_medium=referral) | 140% | 1.3x | 满血cc max ，千万不要破甲噢~（cc max分组） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/bluebirdapi) |
-| 420 | [AmAPI](https://amapi.ai?utm_source=tokenplus.app&utm_medium=referral) | 720% | 7.2x | Anthropic 官方API，极度稳定，适合企业用户（cc-official） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/amapi) |
+| 323 | [不烧心](https://www.shaoxinapi.com/register?aff=MF7NF22L284P&utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | Claude Fable 系列（claude-fable） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/shaoxinapi) |
+| 324 | [ePhone AI](https://platform.ephone.ai?utm_source=tokenplus.app&utm_medium=referral) | 15% | 0.15x | Claude-混合 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ephone) |
+| 325 | [GPTeam](https://gpteamservices.com?utm_source=tokenplus.app&utm_medium=referral) | 15% | 0.15x | Claude Code MAX 订阅号池资源分组，🈲蒸馏！！！（CC-MAX） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/gpteam) |
+| 326 | [ModelPod](https://modelpod.me/register?aff=7ZZX&utm_source=tokenplus.app&utm_medium=referral) | 15% | 0.15x | default | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/modelpod) |
+| 327 | [万法AI](https://wanfaai.com?utm_source=tokenplus.app&utm_medium=referral) | 16% | 1.1x | 保留官方Claude Code原生system、tools、messages与工作流，零追加隐藏提示词，零删改原生请求（CC-MAX 0注入） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/wanfa) |
+| 328 | [LMU AI · 灵眸](https://api.lmuai.ai?utm_source=tokenplus.app&utm_medium=referral) | ≥16% | 2.4x | Claude-PRO 超值套餐，AWS 渠道，不限制日用量。周额度 $1600，月额度 $4350，有效期 30 天。支持 CC、OpenClaw、Hermes 等客户端。倍率 2.4x，折算汇率 1.11元人民币 = 1美元额度。（【月卡】C-PRO 旗舰版） | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/lmuai) |
+| 329 | [猫咪魔法](https://api.aicatstudios.com?utm_source=tokenplus.app&utm_medium=referral) | 17% | 1.15x | 官方账号满血cc，只可用于 claude code（Claude Max分组） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aicat) |
+| 330 | [Best Codex](https://api.bestcodex.xyz?utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | 适合对质量、稳定性和复杂任务表现有更高要求的用户，长文档、深度分析、代码处理、正式工作流表现更完整，推荐作为主力分组使用。（Claude 纯血｜稳定旗舰｜1.2x（推荐）） | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/bestcodex) |
+| 331 | [DasuAPI](https://dasuapi.com?utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | ccmax | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/dasuapi) |
+| 332 | [Token API](https://token.xn--cjz.space?utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | 不可蒸馏、破限      智商自测，纯纯纯（Claude MAX 1.2×） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/tokenapicjz) |
+| 333 | [ConanRelay API](https://conanrelay.com/sign-up?aff=R5aN&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | 仅官方客户端使用（CC max特惠倍率） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/tangseng) |
+| 334 | [MonkingAI](https://www.monking.ai/register?aff=dGzK&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | 独立于活动分组的max账号号池，只为求稳（Claudecode-求稳分组） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/monking-ai) |
+| 335 | [真的AI](https://zhende.ai/register?aff=BUYJRMB5LSAT&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | Claude 自建  禁止蒸馏 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aiapis) |
+| 336 | [米 Token](https://metoken.cc/register?aff=4Yfj&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | ccmax自营速刷号池-仅官方客户端 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/metoken) |
+| 337 | [BigModel](https://www.bigmodel.ltd/register?aff=uBpF&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | Claude-Max | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/bigmodel) |
+| 338 | [Code0.ai](https://console.code0.ai/register?aff=Sa4w&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | 微注入ccmax | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/code0) |
+| 339 | [QuickRouter](https://quickrouter.ai?utm_source=tokenplus.app&utm_medium=referral) | 18% | 0.17648x | 特价Claude Code | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/quickrouter) |
+| 340 | [OfApp.cn](https://api.ofapp.cn/register?aff=RRC2V4MHHQ2S&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | ✓ Claude Max ✓ 企业稳定线路 ✓ 微注复签-可蒸馏（Anthropic - Claude Max - 余额计费） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ofapp) |
+| 341 | [AI2Jarvis](https://smallice.xyz/register?aff=NS468SY4CWPA&utm_source=tokenplus.app&utm_medium=referral) | 18% | 1.2x | 微注入、不限客户端（Claude-Max-不限制客户端） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/smallice-ai) |
+| 342 | [AICoding](https://aicoding.inc?utm_source=tokenplus.app&utm_medium=referral) | 19% | 0.19x | 新充值：mixed *0.19（Claude · mixed 通道） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aicoding-sh) |
+| 343 | [Vibe-SUBSAPI](https://vibe-subsapi.com/register?aff=ZQYRZH7GF5DH&utm_source=tokenplus.app&utm_medium=referral) | 19% | 1.3x | 微注入增加了防封提示词适合coding（Claude Max微注入） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/vibesubsapi) |
+| 344 | [happyClaw](https://ai.happyclaw.pro/register?aff=9PTZ97LT92ZZ&utm_source=tokenplus.app&utm_medium=referral) | 19% | 1.3x | Claude-Max 满血，智商稳定（Claude Code Max 智商满血号池） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/happyclaw) |
+| 345 | [Luccc API](https://luccc.uk/sign-up?aff=9mCQ&utm_source=tokenplus.app&utm_medium=referral) | 19% | 1.3x | Claude | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/luccc) |
+| 346 | [毛毛虫中转](https://api.mmcapi.cn?utm_source=tokenplus.app&utm_medium=referral) | 19% | 1.3x | 企业级稳定！claude（只准客户端——破甲直接封你号） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/mmcapi) |
+| 347 | [4Router](https://4router.net?utm_source=tokenplus.app&utm_medium=referral) | 19% | 1.3x | 第三方满血Claude(仅限CC)（ClaudeHybrid） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/4router) |
+| 348 | [TimeRoar AI](https://ai.timeroarai.com/register?aff=NBMZRN94K9K8&utm_source=tokenplus.app&utm_medium=referral) | 19% | 1.3x | 满血ccmax（CCMAX-满血） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/timeroarai) |
+| 349 | [LinoRoute](https://linoroute.com/register?aff=kOd4&utm_source=tokenplus.app&utm_medium=referral) | 19% | 0.19412800000000002x | Kiro-Claude-1 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/linoroute) |
+| 350 | [九六数字](https://api.jiu96.com/register?aff=K2B6KNX76PZS&utm_source=tokenplus.app&utm_medium=referral) | 20% | 1x | claude-余额结算（不能用1M） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/jiu96) |
+| 351 | [AutoThink](https://api.autothink.space/register?aff=JB2TKNTPUA2V&utm_source=tokenplus.app&utm_medium=referral) | ≥20% | 1x | 【Max号池】支持Claude模型：claude-fable-5, claude-opus-5, claude-sonnet-5 多次 订阅/续费 套餐，时长累加，订阅1次=1月，2次=2月，以此类推。 支持接入opencode、Claude code、openclaw、Hermes Agent等 订阅套餐一经售出，概不退款，请确认规则后再购买。（Claude Max 160月卡） | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/autothink) |
+| 352 | [小鸡农场付费](https://api.68886868.xyz?utm_source=tokenplus.app&utm_medium=referral) | 20% | 1.35x | cc（cc-max） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xiaoji) |
+| 353 | [AI Tokens Flux](https://aitokensflux.com?utm_source=tokenplus.app&utm_medium=referral) | 20% | 1.5x（站内基价是官方的 0.9 倍） | claude · Opus 4.1 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ai-tokens-flux) |
+| 354 | [Primordial AI](https://www.primoraihub.com?utm_source=tokenplus.app&utm_medium=referral) | 20% | 1x（站内基价是官方的 0.2 倍） | default · Sonnet 4.6 | 按量 | 2026-11-26 | [详情](https://www.tokenplus.app/s/primordial) |
+| 355 | [Zashmodel](https://zashmodel.com/register?aff=Lgy0&utm_source=tokenplus.app&utm_medium=referral) | 20% | 0.2x | claude-steady | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/zashmodel) |
+| 356 | [ApiPorter](https://apiporter.com?utm_source=tokenplus.app&utm_medium=referral) | 21% | 1.4x | Claude优惠分组（不稳定）（Claude_flex） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/apiporter) |
+| 357 | [拓扑API](https://api.toporeduce.cn/register?aff=8hTS&utm_source=tokenplus.app&utm_medium=referral) | 21% | 0.2x | 纯Max号池 90缓存 可外接 官方2折 优惠80%（Claude-Max） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/toporeduce) |
+| 358 | [ModelFlare](https://modelflare.dev/sign-in?aff=CIEA&utm_source=tokenplus.app&utm_medium=referral) | ≥21% | 0.25x | US$1,800 usage quota over 28 days, issued as US$450 every 7 days.（US$1,499.99 · Modelflare 28-Day Subscription · claude-award） | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/modelflare) |
+| 359 | [云卡卡](https://api.168box.xyz/register?aff=JZRDBUE2PBRN&utm_source=tokenplus.app&utm_medium=referral) | 21% | 1.6x | Claude max 满血（cc-max） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/168box) |
+| 360 | [猪猪 API](https://kpzhu.com?utm_source=tokenplus.app&utm_medium=referral) | 21% | 0.2x | 不问来源，过各种检测，支持思维链（Claude code 特惠满分过检） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/kpzhu) |
+| 361 | [极客API](https://xckjj.com?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | Claude官转特惠分组 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xckjj-com) |
+| 362 | [RelayNest](https://relaynest.top/register?aff=VU695823BVRY&utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | claude code专用，缓存高（ccmax） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/relaynest) |
+| 363 | [YKH.AI](https://api.ykh.ai/sign-up?aff=rGJe&utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | 不限制客户端（CC-Max号池） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ykhai) |
+| 364 | [DuckCoding](https://www.duckcoding.ai?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | Self-built subscription account pool with Max subscription of $200, fully functional, Exclusively for Claude Code（Claude Code专用） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/duckcoding) |
+| 365 | [Aivoza](https://aivoza.com?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | 「CCMAX」Claude | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aivoza) |
+| 366 | [LinkFree](https://linkfree.cc/register?aff=A2BHKA28THCG&utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | Coding（Claude Max - 生产力） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/linkfree) |
+| 367 | [Omgt API](https://newapi.omgteam.me?utm_source=tokenplus.app&utm_medium=referral) | 22% | 3x | claude100%max（claude官转） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/omgt) |
+| 368 | [beara](https://api.beara.top?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | max号池，cctest测试满分，智力满分，目前量小，量大提前联系。（Claude 原生） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/api-beara-top) |
+| 369 | [赔钱Code](https://pqcode.one?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | Claude 满血（Claude） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/pqcode) |
+| 370 | [AI Chat](https://chat.ekti.cc?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | Claude max（claude-max） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ai-chat) |
+| 371 | [ChunXue API](https://www.chunxueapi.com?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | 正价Max订阅池,禁蒸馏,禁破限,发现封号不退款，0注入现签（Claude Max） | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/chunxue-api) |
+| 372 | [Logits Token](https://logitstoken.com/register?aff=ptVt&utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | cc内接（CC Max满血号池(官方客户端)） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/logitstoken) |
+| 373 | [新思路Ai](https://xinsiluai.com/register?aff=LDR5EZN37G42&utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | claude-kiro分组 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xinsilu) |
+| 374 | [HolySheep AI](https://www.holysheep.cn/pricing?utm_source=tokenplus.app&utm_medium=referral) | ≥23% | 1x | LLM 套餐 · 企业版 | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/holysheep) |
+| 375 | [SudoCode](https://sudocode.chat?utm_source=tokenplus.app&utm_medium=referral) | 24% | 1.6x | CC-MAX 稳定分组，高可用（CC-MAX稳定） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/sudocode) |
+| 376 | [Zivv API](https://zivv.pro?utm_source=tokenplus.app&utm_medium=referral) | 24% | 1.6x | Claude MAX 自研号池，限制【Claude code,Claude Desktop 使用】 不可蒸馏（Claude MAX） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/zivv) |
+| 377 | [Doro Ai](https://doro.lat?utm_source=tokenplus.app&utm_medium=referral) | 24% | 1.6x | claude官方max订阅纯血渠道,只能在cc cli 或 vs cc中使用（claude max） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/doro) |
+| 378 | [科技狐API](https://xiaohuliapi.pw/register?aff=6B2Q&utm_source=tokenplus.app&utm_medium=referral) | 24% | 2x | 满血高缓｜官方 Max 订阅通道，仅支持 Claude Code 使用，禁止破限，比较稳定（Claude-max） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xiaohuliapi) |
+| 379 | [客栈 AI](https://kezhanai.com?utm_source=tokenplus.app&utm_medium=referral) | 24% | 0.23529411764705885x | claude（ccmax） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/kuapi) |
+| 380 | [hao.ai](https://hao.ai/r/K8N8Q7A1?utm_source=tokenplus.app&utm_medium=referral) | 24% | 0.24x | Anthropic · 2.4 折 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/haoai) |
+| 381 | [ccgo](https://www.ccgoai.com/register?aff=AS5ZA95UGP3Q&utm_source=tokenplus.app&utm_medium=referral) | 24% | 1.65x | 限制Claude code/VS code客户端（CC MAX满血号池 限制客户端） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ccgo) |
+| 382 | [SchylerAI小栈](https://api.schyler.top/register?aff=DD2LYU38KVRE&utm_source=tokenplus.app&utm_medium=referral) | 26% | 1.8x | Claude-Max-满血 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/schyler) |
+| 383 | [大耳朵胡图图中转站](https://bighututu.me?utm_source=tokenplus.app&utm_medium=referral) | ≥26% | 1x | Claude 模型分组：Opus / Sonnet / Haiku / Fable 系列（claude系列模型） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/bighututu) |
+| 384 | [StarLink API](https://sub.chancexj.com/register?aff=NX3DTX4FXNDT&utm_source=tokenplus.app&utm_medium=referral) | 27% | 1.8x | 纯血CCMax可外接，有防封提示词，官方订阅（claude max 分组） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/starlink) |
+| 385 | [BUZZ](https://buzzai.cc/register?aff=TE04gvVj&utm_source=tokenplus.app&utm_medium=referral) | 27% | 0.27x | Claude-Corp | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/buzz) |
+| 386 | [Api.Airforce](https://api.airforce?utm_source=tokenplus.app&utm_medium=referral) | 29% | 1x（站内基价是官方的 0.289 倍） | 按量付费 · Fable 5.1 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/api-airforce) |
+| 387 | [MikuAPI](https://mikuapi.org?aff=3GUE245XYWPD&utm_source=tokenplus.app&utm_medium=referral) | 29% | 2x | Claude-Max逆向 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/mikuapi) |
+| 388 | [jcode](https://jcode.one?utm_source=tokenplus.app&utm_medium=referral) | 29% | 2x | 桌面端也可以使用此渠道（claude-max-可外接） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/jcode) |
+| 389 | [OneHop](https://onehop.ai/invite/U987JK?utm_source=tokenplus.app&utm_medium=referral) | 30% | 0.3x | Claude · 70% OFF | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/onehop) |
+| 390 | [CC Router](https://ccrouter.ai?utm_source=tokenplus.app&utm_medium=referral) | 31% | 2x | 仅限CC客户端，不接三方客户端（自营Max号池现签0注入） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ccrouter) |
+| 391 | [API GetEzClaw](https://api.getezclaw.com?utm_source=tokenplus.app&utm_medium=referral) | 33% | 15x | Claude 專用（claude） | 按量 | 2026-11-24 | [详情](https://www.tokenplus.app/s/api-getezclaw) |
+| 392 | [OneNode API](https://www.onenode.space?utm_source=tokenplus.app&utm_medium=referral) | 33% | 1x（站内基价是官方的 0.6 倍） | default · Fable 5 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/onenode-api) |
+| 393 | [HohoAI](https://hohocode.ai?utm_source=tokenplus.app&utm_medium=referral) | 34% | 1x（站内基价是官方的 0.333 倍） | default · Sonnet 4.6 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/hohoai) |
+| 394 | [XycAi](https://xyc.ai/register?aff=2E2c&utm_source=tokenplus.app&utm_medium=referral) | 35% | 0.35x | 2.7倍率、官方满血、官方母号、无任何限制、全模型长上下文、图片、搜索、适合大项目开发主要生产力（实测100+小时长任务存活以及26万个文件的前端任务几分钟到达）（Claude 企业版） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xycai) |
+| 395 | [APIHopper](https://apihopper.com/register?aff=doUs&utm_source=tokenplus.app&utm_medium=referral) | 35% | 0.35x | Claude \| Max pool（claude-max） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/apihopper) |
+| 396 | [WMB-AI](https://api.wmbai.com?utm_source=tokenplus.app&utm_medium=referral) | 37% | 0.5x | ClaudeCodeMax官方池稳定性极高（ClaudeMax） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/wmb-ai) |
+| 397 | [LLMAI](https://llmai.dev?utm_source=tokenplus.app&utm_medium=referral) | 40% | 1x（站内基价是官方的 0.4 倍） | Per-Token · Fable 5.1 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/llmai-dev) |
+| 398 | [Latix](https://app.latix.ai/register?aff=XfPi&utm_source=tokenplus.app&utm_medium=referral) | 41% | 0.4x | PR_Low | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/latix) |
+| 399 | [Sublyx](https://api.sublyx.org/register?aff=SQFC9DDCCCN9&utm_source=tokenplus.app&utm_medium=referral) | 47% | 3.5x | ClaudeMax 非华强北 保真 可看号池 可外接 不可蒸馏 不限制客户端 已过大厂测试 微注入 测试好再用（Claude-Max-特惠-企业级） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/sublyx) |
+| 400 | [SudoCode](https://sudocode.us?utm_source=tokenplus.app&utm_medium=referral) | 50% | 3.445x | claude零注入专用（claude 0pi） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/sudocodeus) |
+| 401 | [7470AI基地](https://www.7470.cn/sign-up?aff=HBH4&utm_source=tokenplus.app&utm_medium=referral) | 55% | 1x（站内基价是官方的 3.75 倍） | claude · Opus 5.5 | 按量 | 2026-11-27 | [详情](https://www.tokenplus.app/s/ai7470) |
+| 402 | [Draftworks](https://www.draftworks.dev?utm_source=tokenplus.app&utm_medium=referral) | 60% | 0.6x | Base tier（40% off） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/draftworks) |
+| 403 | [ChatGPT API](https://chatgpt-api.dev?utm_source=tokenplus.app&utm_medium=referral) | 70% | 0.7x | 按量付费 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/chatgpt-api-dev) |
+| 404 | [AIAPI.world](https://aiapi.world?utm_source=tokenplus.app&utm_medium=referral) | 80% | 0.1445x（站内基价是官方的 5.5168 倍） | 全部分组（0.1445x） · Fable 5.1 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aiapiworld) |
+| 405 | [HaryAI](https://haryai.com?utm_source=tokenplus.app&utm_medium=referral) | 80% | 1x | Claude | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/haryai) |
+| 406 | [Poixe AI](https://poixe.com?utm_source=tokenplus.app&utm_medium=referral) | 80% | 0.8x | 平台折扣 8.0 折（Claude 系列） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/poixe) |
+| 407 | [ClaudeAPI](https://apito.ai/zh/?utm_source=tokenplus.app&utm_medium=referral) | 82% | 1x | 默认分组（default） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/claudeapi) |
+| 408 | [BeeRouter](https://beerouter.ai/register?invite=5GZ4X2Y&utm_source=tokenplus.app&utm_medium=referral) | 85% | 0.85x | Claude | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/beerouter) |
+| 409 | [tallius.ai](https://api.tallius.ai?utm_source=tokenplus.app&utm_medium=referral) | 95% | 1x | Premium Trail | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/tallius) |
+| 410 | [EasyRouter](https://easyrouter.io?utm_source=tokenplus.app&utm_medium=referral) | 100% | 1x | default | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/easyrouter) |
+| 411 | [RouterLink](https://routerlink.ai?ref=jQqe1YQj&utm_source=tokenplus.app&utm_medium=referral) | 100% | 1x | WORLD3 Router North America | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/routerlink) |
+| 412 | [AI Router](https://airouter.org?utm_source=tokenplus.app&utm_medium=referral) | 100% | 6.8x | 官方 API 直连（svip） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/airouter-org) |
+| 413 | [AI/ML API](https://aimlapi.com?utm_source=tokenplus.app&utm_medium=referral) | 100% | 1x | Pay As You Go | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aimlapi) |
+| 414 | [LLM Gateway](https://llmgateway.io?utm_source=tokenplus.app&utm_medium=referral) | 105% | 1x | 按量（Credits） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/llm-gateway) |
+| 415 | [TrustedRouter](https://trustedrouter.com?utm_source=tokenplus.app&utm_medium=referral) | 106% | 1x | Prepaid credits | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/trustedrouter) |
+| 416 | [OhMyGPT](https://x.dogenet.win/i/AIICON1A?utm_source=tokenplus.app&utm_medium=referral) | 108% | 1.1x | Standard · Claude | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ohmygpt) |
+| 417 | [大肘子API](https://api.dzzi.ai?utm_source=tokenplus.app&utm_medium=referral) | 118% | 8x | 正价官KEY | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dzzi) |
+| 418 | [青鸟 API](https://bluebirdapi.com/register?aff=IXBu&utm_source=tokenplus.app&utm_medium=referral) | 140% | 1.3x | 满血cc max ，千万不要破甲噢~（cc max分组） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/bluebirdapi) |
+| 419 | [AmAPI](https://amapi.ai?utm_source=tokenplus.app&utm_medium=referral) | 720% | 7.2x | Anthropic 官方API，极度稳定，适合企业用户（cc-official） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/amapi) |
 
 ## GPT（Codex）
 
-450 家 / 3872 档。网页版：https://www.tokenplus.app/gpt
+449 家 / 3876 档。网页版：https://www.tokenplus.app/gpt
 
 | # | 站点 | 占官方价 | 站上倍率 | 档位 | 计价 | 核价日 | |
 | --: | --- | --: | --- | --- | --- | --- | --- |
@@ -467,19 +466,19 @@
 | 19 | [老六ai](https://ai.laoliu.co/register?aff=QF17&utm_source=tokenplus.app&utm_medium=referral) | 0.44% | 0.03x | 综合市场成本上限0.08之间，大多数0.04-0.06直接浮动（gpt混池特惠） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/laoliu) |
 | 20 | [橙子中转站](https://api.orange30.top/register?aff=BUUFV6CC4F48&utm_source=tokenplus.app&utm_medium=referral) | 0.45% | 0.03x | 不降智（6.3a） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/orange30) |
 | 21 | [CodesOnline](https://free.codesonline.dev/register?aff=59MBHFYMDFK9&utm_source=tokenplus.app&utm_medium=referral) | ≥0.48% | 0.18x | gpt套餐（234元1300刀月卡（gpt）） | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/codesonline) |
-| 22 | [NB API](https://new.nbapi.cc/sign-up?aff=xdRG&utm_source=tokenplus.app&utm_medium=referral) | 0.51% | 0.035x | 福利稳定混合池，不保证智商（ChatGPT福利【稳定】） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/nbapi) |
-| 23 | [Niccom API](https://www.niccom.com.cn/register?aff=F7Ev&utm_source=tokenplus.app&utm_medium=referral) | ≥0.52% | 0.08x | 适合短期项目或临时需求（日卡福利套餐 · GPT-5.6 Sol） | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/niccom) |
-| 24 | [Moniker](https://aimoniker.top?utm_source=tokenplus.app&utm_medium=referral) | 0.59% | 0.04x | gpt福利分组，85%左右的缓存，不降智（codex-福利） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/moniker) |
-| 25 | [w2api](https://w2api.xyz/register?aff=ZDY4DEHDTQU7&utm_source=tokenplus.app&utm_medium=referral) | 0.59% | 0.04x | 混合号池，有luna模型，高稳定性可以选择另一plus分组（超低价福利-【plus+team】） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/w2api) |
-| 26 | [DragonAPI](https://newapi.dragon3api.com/sign-up?aff=5g52&utm_source=tokenplus.app&utm_medium=referral) | 0.59% | 0.04x | GPT 最低价档 · 现在智力正常，不降智（gpt-特惠） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dragonapi) |
-| 27 | [CodeKey](https://codekey.ai/register?aff=MCU6XGWSWB2S&utm_source=tokenplus.app&utm_medium=referral) | 0.59% | 0.04x | 主推低价渠道,不保证不降智.禁止蒸馏.禁止破限(有口水)（Codex.特惠分组） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/codekey) |
-| 28 | [Apiko](https://a-piko.top/register?aff=E48XZMH6S99U&utm_source=tokenplus.app&utm_medium=referral) | 0.59% | 0.04x | GPT-原生-头车特惠，低价不降智福利，价格较为浮动（Codex-不降智特惠） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/a-piko) |
-| 29 | [Hiyo codex](https://codex.hiyo.top/register?aff=XSWY3EVQBN8D&utm_source=tokenplus.app&utm_medium=referral) | ≥0.59% | 1x（站内基价是官方的 0.8 倍） | 订阅 · codex特惠分组 · GPT-5.6 Sol | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/hiyo) |
-| 30 | [快跑AI](https://kuaipao.pro?utm_source=tokenplus.app&utm_medium=referral) | 0.59% | 0.1x | gpt-6.3-astra特价（6.3-astra-专属特价） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/kuaipao-ai) |
-| 31 | [蒜鸟 API](https://api.suanniao.shop/sign-up?aff=aDgX&utm_source=tokenplus.app&utm_medium=referral) | 0.61% | 0.055x（站内基价是官方的 0.75 倍） | Codex Plus 号池 · GPT-5.6 Terra | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/suan-niao-api) |
-| 32 | [无限星河](https://infistar.ai?utm_source=tokenplus.app&utm_medium=referral) | 0.63% | 0.0428571x | 多渠道混合-JQ | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/infistar-ai) |
-| 33 | [ZZSwitch](https://www.zzswitch.com?utm_source=tokenplus.app&utm_medium=referral) | 0.66% | 0.045x | 特惠plus | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/zzswitch) |
-| 34 | [OH LAO](https://ohlaoai.com?utm_source=tokenplus.app&utm_medium=referral) | 0.66% | 0.045x | 限时特惠---拉闸就切换(对接外部渠道)（ChatGPT 特价） | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/ohlao) |
+| 22 | [OH LAO](https://ohlaoai.com?utm_source=tokenplus.app&utm_medium=referral) | 0.48% | 0.18x（站内基价是官方的 0.18 倍） | ChatGPT 免费UltraFast【标准版】 · GPT-6 Astra | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ohlao) |
+| 23 | [NB API](https://new.nbapi.cc/sign-up?aff=xdRG&utm_source=tokenplus.app&utm_medium=referral) | 0.51% | 0.035x | 福利稳定混合池，不保证智商（ChatGPT福利【稳定】） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/nbapi) |
+| 24 | [Niccom API](https://www.niccom.com.cn/register?aff=F7Ev&utm_source=tokenplus.app&utm_medium=referral) | ≥0.52% | 0.08x | 适合短期项目或临时需求（日卡福利套餐 · GPT-5.6 Sol） | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/niccom) |
+| 25 | [Moniker](https://aimoniker.top?utm_source=tokenplus.app&utm_medium=referral) | 0.59% | 0.04x | gpt福利分组，85%左右的缓存，不降智（codex-福利） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/moniker) |
+| 26 | [w2api](https://w2api.xyz/register?aff=ZDY4DEHDTQU7&utm_source=tokenplus.app&utm_medium=referral) | 0.59% | 0.04x | 混合号池，有luna模型，高稳定性可以选择另一plus分组（超低价福利-【plus+team】） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/w2api) |
+| 27 | [DragonAPI](https://newapi.dragon3api.com/sign-up?aff=5g52&utm_source=tokenplus.app&utm_medium=referral) | 0.59% | 0.04x | GPT 最低价档 · 现在智力正常，不降智（gpt-特惠） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dragonapi) |
+| 28 | [CodeKey](https://codekey.ai/register?aff=MCU6XGWSWB2S&utm_source=tokenplus.app&utm_medium=referral) | 0.59% | 0.04x | 主推低价渠道,不保证不降智.禁止蒸馏.禁止破限(有口水)（Codex.特惠分组） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/codekey) |
+| 29 | [Apiko](https://a-piko.top/register?aff=E48XZMH6S99U&utm_source=tokenplus.app&utm_medium=referral) | 0.59% | 0.04x | GPT-原生-头车特惠，低价不降智福利，价格较为浮动（Codex-不降智特惠） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/a-piko) |
+| 30 | [Hiyo codex](https://codex.hiyo.top/register?aff=XSWY3EVQBN8D&utm_source=tokenplus.app&utm_medium=referral) | ≥0.59% | 1x（站内基价是官方的 0.8 倍） | 订阅 · codex特惠分组 · GPT-5.6 Sol | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/hiyo) |
+| 31 | [快跑AI](https://kuaipao.pro?utm_source=tokenplus.app&utm_medium=referral) | 0.59% | 0.1x | gpt-6.3-astra特价（6.3-astra-专属特价） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/kuaipao-ai) |
+| 32 | [蒜鸟 API](https://api.suanniao.shop/sign-up?aff=aDgX&utm_source=tokenplus.app&utm_medium=referral) | 0.61% | 0.055x（站内基价是官方的 0.75 倍） | Codex Plus 号池 · GPT-5.6 Terra | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/suan-niao-api) |
+| 33 | [无限星河](https://infistar.ai?utm_source=tokenplus.app&utm_medium=referral) | 0.63% | 0.0428571x | 多渠道混合-JQ | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/infistar-ai) |
+| 34 | [ZZSwitch](https://www.zzswitch.com?utm_source=tokenplus.app&utm_medium=referral) | 0.66% | 0.045x | 特惠plus | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/zzswitch) |
 | 35 | [Dmxcode](https://kuai.dmxcode.com?utm_source=tokenplus.app&utm_medium=referral) | 0.68% | 0.045x | 不降智（福利分组） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dmxcode) |
 | 36 | [SubRouter](https://subrouter.ai/register?aff=hgrs&utm_source=tokenplus.app&utm_medium=referral) | 0.71% | 1x | gpt-6-astra ¥0.48/¥2.4 per M、24h 可用率 99.0%（RelAI · GPT-6 Astra） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/subrouter) |
 | 37 | [TuanAPI](https://apituan.com/register?aff=AH4q&utm_source=tokenplus.app&utm_medium=referral) | ≥0.73% | 1x | 体验卡 | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/apituan) |
@@ -789,113 +788,112 @@
 | 341 | [SwitchBase](https://switchbase.vip?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 1x | 默认开启免费 fast，全模型不降智，超高缓存，支持 websockets（gpt） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/switchbase) |
 | 342 | [LLM API](https://llmapi.pro?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | GPT-5.x 低价档，售价 0.2x 官方价（2026-07-22 由 0.4x 下调）。（GPT 低价） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/llmapi) |
 | 343 | [Dragon Code](https://dragoncode.codes?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | 特惠分组，随时可能下线，缓存及稳定性稍差，如果报错就重试或新开会话  还是无效建议切换0.8稳定分组（Codex-特价） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/dragoncode) |
-| 344 | [XiaoQ AI](https://ai.lenmeng.com/register?aff=S4E28BLZ2R6R&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | GPT | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/xiaoq) |
-| 345 | [Safa API](https://api.discordtool.vip?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | pro池稳定不降智，可蒸馏（GPT专用） | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/safaapi) |
-| 346 | [旺旺中转站](https://api.bbww.top?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | Codex专用（0.3倍率）（Codex） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/api-bbww-top) |
-| 347 | [MFAPI](https://mfttai.com?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | GPT 系列模型，支持生图（GPT） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/mfapi) |
-| 348 | [听澜](https://tinglan.si?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | Codex （可外接 Pro号池 假一赔十）（vip2_pro） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/mochiapi) |
-| 349 | [星思研](https://gzxsy.vip?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | 套餐-Codex分组（套餐-Codex） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/gzxsy-vip) |
-| 350 | [米 Token](https://metoken.cc/register?aff=4Yfj&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | Codex专用分组-企业级号池 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/metoken) |
-| 351 | [TokenGood](https://tokengood.net?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | 0 注入满血不降智，98+% 缓存（OpenAI） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/tokengood) |
-| 352 | [Code0.ai](https://console.code0.ai/register?aff=Sa4w&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 1x（站内基价是官方的 0.3 倍） | Code X · GPT-6.1 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/code0) |
-| 353 | [CCPlus](https://hk.ccplus.site/register?aff=T73X4KGUNEXS&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | codex-gpt-plus（低速低稳） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ccplus) |
-| 354 | [翼颢AI](https://api.xinsuan.pro/register?aff=KC0S&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | ChatGPT PRO特惠分组 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xinsuan) |
-| 355 | [TabCode](https://tabcode.cc?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.375x | 0.375倍率（相当于0.3元一刀）；便宜好用 低价vibe首选（Codex-Plus号池） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/tabcode) |
-| 356 | [圣诞老人AI](https://santaa.ai/register?aff=ADH2SSVJTL8Y&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | 支持：GPT-5.5、GPT-5.4、GPT-5.3-Codex、GPT-5.4-Mini（CodeX） | 按量 | 2026-11-27 | [详情](https://www.tokenplus.app/s/santaa) |
-| 357 | [ClaudeCN](https://claudecn.top/register?aff=MpKd&utm_source=tokenplus.app&utm_medium=referral) | ≥4.6% | 0.5x | 高级开发者套餐 · gpt-codex · GPT-5.6 Sol | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/claudecn) |
-| 358 | [Constreet](https://constreet.cc?utm_source=tokenplus.app&utm_medium=referral) | ≥4.7% | 0.4x | 实际折扣为余额的80%，全分组通用（团队版 · Codex-GPT） | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/constreet) |
-| 359 | [万径归一](https://www.shwll.cn/register?aff=uYip&utm_source=tokenplus.app&utm_medium=referral) | 4.9% | 0.05x | gpt-不降智-经济 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/shwll) |
-| 360 | [CoderPlan](https://coderplan.ai?utm_source=tokenplus.app&utm_medium=referral) | 5.1% | 0.35x | Codex Pro 满血 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/coderplan) |
-| 361 | [AI Tokens Flux](https://aitokensflux.com?utm_source=tokenplus.app&utm_medium=referral) | 5.1% | 0.35x | cx-Pro(满血)-不限客户端（codex） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ai-tokens-flux) |
-| 362 | [MonkingAI](https://www.monking.ai/register?aff=dGzK&utm_source=tokenplus.app&utm_medium=referral) | 5.1% | 0.35x | codex-Pro | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/monking-ai) |
-| 363 | [Abyss The One](https://api.shaxia.work/register?aff=UDC85AD76GAR&utm_source=tokenplus.app&utm_medium=referral) | 5.1% | 0.35x | 稳定分组 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/shaxia) |
-| 364 | [Dm AI](https://www.dmiai.xyz/register?aff=QZ4H34D659JX&utm_source=tokenplus.app&utm_medium=referral) | 5.1% | 0.35x | codex | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/dmiai) |
-| 365 | [runapi](https://runapi.co/register?aff=ilfc&utm_source=tokenplus.app&utm_medium=referral) | 5.1% | 0.12963x | 特惠不降智codex pro号池（codex-sale） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/runapi) |
-| 366 | [大耳朵胡图图中转站](https://bighututu.me?utm_source=tokenplus.app&utm_medium=referral) | ≥5.3% | 1x（站内基价是官方的 0.8 倍） | default · GPT-5.6 Sol | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/bighututu) |
-| 367 | [Ekan8](https://api.ekanw.com?utm_source=tokenplus.app&utm_medium=referral) | 5.5% | 1x | 按量 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ekan8) |
-| 368 | [API GetEzClaw](https://api.getezclaw.com?utm_source=tokenplus.app&utm_medium=referral) | 5.5% | 2.5x | GPT 專用（chatgpt） | 按量 | 2026-11-24 | [详情](https://www.tokenplus.app/s/api-getezclaw) |
-| 369 | [ChunXue API](https://www.chunxueapi.com?utm_source=tokenplus.app&utm_medium=referral) | 5.6% | 0.38x | 禁蒸馏,禁破限,一号一IP不降智 无注入长任务稳定（GPT模型专用） | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/chunxue-api) |
-| 370 | [APIHopper](https://apihopper.com/register?aff=doUs&utm_source=tokenplus.app&utm_medium=referral) | 5.6% | 0.07x（站内基价是官方的 0.8 倍） | premium · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/apihopper) |
-| 371 | [HohoAI](https://hohocode.ai?utm_source=tokenplus.app&utm_medium=referral) | 5.6% | 1x | 默认分组（default） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/hohoai) |
-| 372 | [HolySheep AI](https://www.holysheep.cn/pricing?utm_source=tokenplus.app&utm_medium=referral) | ≥5.6% | 1x | LLM 套餐 · 企业版 | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/holysheep) |
-| 373 | [APINebula](https://apinebula.com?utm_source=tokenplus.app&utm_medium=referral) | 5.7% | 0.39x | 满血不降智不限流自建PRO号池！倍率根据成本变化浮动（CODEX） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/apinebula) |
-| 374 | [AOK API](https://aokapi.com?utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | GPT Pro 号池，首字极速，支持gpt-6.3-astra（Codex-专用） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aok) |
-| 375 | [Wander API](https://ai.gameyun.net?utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | OpenAI | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/wander) |
-| 376 | [小流云 API](https://ai.xlyun.pro/sign-up?aff=8RTa&utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 1x（站内基价是官方的 0.4 倍） | default · GPT-5.6 Sol | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/xlyun) |
-| 377 | [Jerry API](https://www.jerryapi.com?utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | 默认分组（OPENAI） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/jerryapi) |
-| 378 | [球球Token](https://qiuqiutoken.net?utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | ⛔禁止蒸馏破限， 自动审查封号，永不解封，gpt不降智、不降速（GPT-Pro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/qiuqiutoken-com) |
-| 379 | [AnyRoute](https://cc.anyroute.io?utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | 满血不降智，85%缓（GPT - Pro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/anyroute) |
-| 380 | [Logits Token](https://logitstoken.com/register?aff=ptVt&utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | gpt企业级，首字超15s减免 10%，超30s全免（GPT慢必赔） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/logitstoken) |
-| 381 | [VelaMost](https://velamost.com/register?aff=3xma&utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | codex稳定线路 5x号池（codex） | 按量 | 2026-11-20 | [详情](https://www.tokenplus.app/s/velamost) |
-| 382 | [Yomi API](https://yomiapi.com/r/GXAIIWlxr01H?utm_source=tokenplus.app&utm_medium=referral) | 6.1% | 0.06x | 站长主推，智商在线，高峰期可能线路会拥挤，波动时请切换其他线路（GPT 特惠线路优化） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/yomiapi) |
-| 383 | [熊猫API](https://api520.pro?utm_source=tokenplus.app&utm_medium=referral) | 6.3% | 1x（站内基价是官方的 107.8 倍） | default · GPT-5.6 Terra | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/api520-pro) |
-| 384 | [青鸟 API](https://bluebirdapi.com/register?aff=IXBu&utm_source=tokenplus.app&utm_medium=referral) | 6.4% | 0.06x | 低价plus分组，性价比高，稳定性不保证（gpt-plus） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/bluebirdapi) |
-| 385 | [聚星AI](https://juxingai.top?utm_source=tokenplus.app&utm_medium=referral) | 6.7% | 0.8x（站内基价是官方的 0.5736 倍） | gpt · GPT-5.4 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/juxingai-top) |
-| 386 | [noonoo.ai](https://noonoo.ai?utm_source=tokenplus.app&utm_medium=referral) | 7.0% | 1x（站内基价是官方的 0.07 倍） | default · GPT-5.5 | 按量 | 2026-11-24 | [详情](https://www.tokenplus.app/s/noonoo) |
-| 387 | [DawCode](https://dawclaudecode.com?utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.5x | codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】（codex） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dawcode) |
-| 388 | [DDS Hub](https://www.ddshub.cc?utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.5x | 推荐使用 CodeX 调用（CodeX基础分组） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ddshub) |
-| 389 | [Omgt API](https://newapi.omgteam.me?utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 1x | codex分组（default） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/omgt) |
-| 390 | [4Router](https://4router.net?utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.5x | Gpt严选号池{red\|（Gpt推荐选这个）}（GptHyper） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/4router) |
-| 391 | [APIKEY.FUN](https://apikeyfun.com?utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.5x | ChatGPT 正价 Pro 号池，福利分组，满血不降智，支持外接，但高峰期可能会比较繁忙，不建议用于生产环境。（Codex Lite（特价福利）） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/apikeyfun-com) |
-| 392 | [AIGC Token](https://aigc-token.com/sign-up?aff=JTXe&utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.5x | 逆向分组（逆向openai） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aigc-token) |
-| 393 | [QuickRouter](https://quickrouter.ai?utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.07354x | 特价codex | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/quickrouter) |
-| 394 | [OfApp.cn](https://api.ofapp.cn/register?aff=RRC2V4MHHQ2S&utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.5x | ✓ 官 Key 融合高速稳定第一不降智 ✓ Luna 费用见模型广场。（GPT Codex - 企业版 - 限时强制Ultra-Fast八倍速） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ofapp) |
-| 395 | [AceToken.ai](https://acetoken.ai?utm_source=tokenplus.app&utm_medium=referral) | 7.5% | 0.075x | GPT 全系与生图 · 最省 · 官方价 7.5%（GPT自营） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/acetoken-ai) |
-| 396 | [Duckcode](https://duckcode.cn?utm_source=tokenplus.app&utm_medium=referral) | 7.8% | 1x | 已支持最新模型，GPT-6.3-astra，生图最便宜。生图ID：gpt-image-2， 支持新模型：gpt-6.3-astra、gpt-6.2-astra、gpt-6.2-sol（标准级-codex） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/duckcode) |
-| 397 | [UoCode](https://www.uocode.com?utm_source=tokenplus.app&utm_medium=referral) | 8.0% | 0.08x | 特惠渠道穩定性一般（GTP Codex 全家桶） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/uocode) |
-| 398 | [LinoRoute](https://linoroute.com/register?aff=kOd4&utm_source=tokenplus.app&utm_medium=referral) | 8.1% | 0.080894x | Codex-Gpt-1 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/linoroute) |
-| 399 | [兔子API](https://api.tu-zi.com?utm_source=tokenplus.app&utm_medium=referral) | 8.2% | 0.8x | Codex | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/tuzi) |
-| 400 | [BeefAPI](https://beefapi.com?utm_source=tokenplus.app&utm_medium=referral) | 8.8% | 0.6x | 官方满血gpt pro 20x 号池！ 上下文和记忆拉满！（gpt-pro） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/beefapi) |
-| 401 | [7470AI基地](https://www.7470.cn/sign-up?aff=HBH4&utm_source=tokenplus.app&utm_medium=referral) | 8.8% | 0.6x | 默认分组（default） | 按量 | 2026-11-27 | [详情](https://www.tokenplus.app/s/ai7470) |
-| 402 | [OmniaKey](https://omniakey.com?utm_source=tokenplus.app&utm_medium=referral) | 9.0% | 1x | OpenAI | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/omniakey) |
-| 403 | [ChatGPT API](https://chatgpt-api.dev?utm_source=tokenplus.app&utm_medium=referral) | 9.0% | 0.09x | 按量付费 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/chatgpt-api-dev) |
-| 404 | [开桥](https://openqiao.com/register?aff=CBQMCUF8HXF7&utm_source=tokenplus.app&utm_medium=referral) | 9.6% | 0.65x | v6.2 方案2 GPT Pro特惠按量（上游 G#11）（GPT Pro特惠按量） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/openqiao) |
-| 405 | [AIAPI.world](https://aiapi.world?utm_source=tokenplus.app&utm_medium=referral) | 10.0% | 0.1445x（站内基价是官方的 0.69 倍） | 全部分组（0.1445x） · GPT-5.5 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aiapiworld) |
-| 406 | [Modelsell](https://modelsell.com?utm_source=tokenplus.app&utm_medium=referral) | 10% | 0.1x | 由 Codex Pro 号池组成，不降智版本（Codex Pro） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/modelsell) |
-| 407 | [Primordial AI](https://www.primoraihub.com?utm_source=tokenplus.app&utm_medium=referral) | 10% | 1x（站内基价是官方的 0.1 倍） | default · GPT-5.5 | 按量 | 2026-11-26 | [详情](https://www.tokenplus.app/s/primordial) |
-| 408 | [Api.Airforce](https://api.airforce?utm_source=tokenplus.app&utm_medium=referral) | 10% | 1x（站内基价是官方的 0.1 倍） | 按量付费 · GPT-6 Astra | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/api-airforce) |
-| 409 | [OneNode API](https://www.onenode.space?utm_source=tokenplus.app&utm_medium=referral) | 10% | 1x（站内基价是官方的 0.18 倍） | default · GPT-5.6 Sol | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/onenode-api) |
-| 410 | [WorldBase](https://worldbase.ai/register?aff=EL25TGYF689B&utm_source=tokenplus.app&utm_medium=referral) | 10% | 1x | openai | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/worldbase) |
-| 411 | [Aiberm](https://aiberm.com?utm_source=tokenplus.app&utm_medium=referral) | 10% | 0.23x（站内基价是官方的 0.445714 倍） | default · GPT-5.3 Codex | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aiberm) |
-| 412 | [DAPI](https://dapicloud.com?utm_source=tokenplus.app&utm_medium=referral) | 10% | 0.7x | 满血pro20x号池官方中转，量大管饱（gpt-精品-个人版） | 按量 | 2026-11-24 | [详情](https://www.tokenplus.app/s/dapi) |
-| 413 | [猪猪 API](https://kpzhu.com?utm_source=tokenplus.app&utm_medium=referral) | 11% | 0.1x | Gpt pro促销 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/kpzhu) |
-| 414 | [Mirrorstages](https://www.mirrorstages.com?utm_source=tokenplus.app&utm_medium=referral) | 11% | 0.39x（站内基价是官方的 2 倍） | Codex Pro-2 · GPT-6.2 Sol | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/mirrorstages) |
-| 415 | [GPTX.CC](https://gptx.cc?utm_source=tokenplus.app&utm_medium=referral) | 12% | 1x（站内基价是官方的 0.8 倍） | OpenAI · GPT-5.6 Sol | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/gptx-cc) |
-| 416 | [ChipCloud](https://ai.chipcloud.cc?utm_source=tokenplus.app&utm_medium=referral) | 12% | 1x（站内基价是官方的 0.8 倍） | CodeX · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/chipcloud) |
-| 417 | [ApiBot](https://apibot.top/register?aff=YxNA&utm_source=tokenplus.app&utm_medium=referral) | 12% | 1x（站内基价是官方的 0.8 倍） | GPT · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/apibot) |
-| 418 | [WMB-AI](https://api.wmbai.com?utm_source=tokenplus.app&utm_medium=referral) | 12% | 0.2x（站内基价是官方的 0.8 倍） | Codex · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/wmb-ai) |
-| 419 | [hao.ai](https://hao.ai/r/K8N8Q7A1?utm_source=tokenplus.app&utm_medium=referral) | 12% | 0.15x（站内基价是官方的 0.8 倍） | OpenAI · 1.5 折 · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/haoai) |
-| 420 | [OneHop](https://onehop.ai/invite/U987JK?utm_source=tokenplus.app&utm_medium=referral) | 12% | 0.15x（站内基价是官方的 0.8 倍） | GPT · 85% OFF · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/onehop) |
-| 421 | [ePhone AI](https://platform.ephone.ai?utm_source=tokenplus.app&utm_medium=referral) | 12% | 0.15x（站内基价是官方的 0.8 倍） | OpenAI-混合 · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ephone) |
-| 422 | [MintPop API](https://api.mintpop.ai/register?aff=CXUYB658F2CV&utm_source=tokenplus.app&utm_medium=referral) | 13% | 0.9x | ChatGPT | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/mintpop) |
-| 423 | [4SAPI](https://4sapi.com/join-fcfyz7th?aff=6k23&utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | gpt官方编程模型(官方14%折扣)请勿蒸馏感谢！（Gpt-codex） | 按量 | 2026-11-24 | [详情](https://www.tokenplus.app/s/foursapi) |
-| 424 | [AbcRed AI](https://ai.feinian.net?utm_source=tokenplus.app&utm_medium=referral) | ≥15% | 1x | 标准倍率 1（站方：标准倍率按购买时固定，当前结算倍率会动态变化）（[周卡]50积分 · CODEX/GPT-US1-SUB2API） | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/abcred) |
-| 425 | [ToCodex](https://user.tocodex.com?utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | default | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/tocodex) |
-| 426 | [大肘子API](https://api.dzzi.ai?utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | 默认按次分组，小白一般选这个即可（default） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dzzi) |
-| 427 | [Clauddy](https://clauddy.com?utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | Codex Pro专用（OpenAI） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/clauddy) |
-| 428 | [ModelPod](https://modelpod.me/register?aff=7ZZX&utm_source=tokenplus.app&utm_medium=referral) | 15% | 0.15x | default | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/modelpod) |
-| 429 | [XycAi](https://xyc.ai/register?aff=2E2c&utm_source=tokenplus.app&utm_medium=referral) | 19% | 0.19x | 1x倍率、官方满血、官方母号、无任何限制、全模型长上下文、图片、搜索、适合大项目开发主要生产力（生图不用切换分组，直接均可按照1x倍率生成就行、除非排agent需要才需要切换到独立的GPT生图组）（GPT 企业版） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xycai) |
-| 430 | [AICoding](https://aicoding.inc?utm_source=tokenplus.app&utm_medium=referral) | 19% | 0.19x | Codex 始终享受 1.9 折优惠，此设置仅适用于 Claude。（Codex） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aicoding-sh) |
-| 431 | [CodeSome](https://codesome.ai?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | 建议使用 codex coding 稳定快速（codex） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/codesome) |
-| 432 | [Learn-AI](https://learn-ai.top?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | 1.5（openai） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/learn-ai) |
-| 433 | [ClaudeAPI](https://apito.ai/zh/?utm_source=tokenplus.app&utm_medium=referral) | 31% | 1x（站内基价是官方的 0.3 倍） | default · GPT-6 Astra | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/claudeapi) |
-| 434 | [NX AIHUB](https://www.nxaihub.com?utm_source=tokenplus.app&utm_medium=referral) | 31% | 0.3x | 3折 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/nxaihub) |
-| 435 | [SudoCode](https://sudocode.us?utm_source=tokenplus.app&utm_medium=referral) | 35% | 2.4115x | 基础版-gpt/codex专用（vip gpt） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/sudocodeus) |
-| 436 | [Latix](https://app.latix.ai/register?aff=XfPi&utm_source=tokenplus.app&utm_medium=referral) | 41% | 0.4x | PR_Low | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/latix) |
-| 437 | [Draftworks](https://www.draftworks.dev?utm_source=tokenplus.app&utm_medium=referral) | 48% | 0.6x（站内基价是官方的 0.8 倍） | Base tier（40% off） · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/draftworks) |
-| 438 | [九六数字](https://api.jiu96.com/register?aff=K2B6KNX76PZS&utm_source=tokenplus.app&utm_medium=referral) | 59% | 3x | codex/(gpt/image)-余额结算 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/jiu96) |
-| 439 | [BeeRouter](https://beerouter.ai/register?invite=5GZ4X2Y&utm_source=tokenplus.app&utm_medium=referral) | 60% | 0.75x（站内基价是官方的 0.8 倍） | GPT · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/beerouter) |
-| 440 | [Ls. API](https://callxyq.xyz/register?aff=iHzY&utm_source=tokenplus.app&utm_medium=referral) | 67% | 4.5x | 一个key就可以调用全模型，时刻稳定（tokenroter） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/callxyq) |
-| 441 | [HaryAI](https://haryai.com?utm_source=tokenplus.app&utm_medium=referral) | 70% | 1x | GPT | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/haryai) |
-| 442 | [Poixe AI](https://poixe.com?utm_source=tokenplus.app&utm_medium=referral) | 80% | 0.8x | 平台折扣 8.0 折（ChatGPT 系列） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/poixe) |
-| 443 | [RouterLink](https://routerlink.ai?ref=jQqe1YQj&utm_source=tokenplus.app&utm_medium=referral) | 80% | 1x（站内基价是官方的 0.8 倍） | WORLD3 Router North America · GPT-5.6 Sol | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/routerlink) |
-| 444 | [OhMyGPT](https://x.dogenet.win/i/AIICON1A?utm_source=tokenplus.app&utm_medium=referral) | 88% | 0.9x | Standard · GPT ×0.9 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ohmygpt) |
-| 445 | [EasyRouter](https://easyrouter.io?utm_source=tokenplus.app&utm_medium=referral) | 100% | 1x | default | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/easyrouter) |
-| 446 | [AI Router](https://airouter.org?utm_source=tokenplus.app&utm_medium=referral) | 100% | 6.8x | 官方 API 直连（svip） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/airouter-org) |
-| 447 | [AI/ML API](https://aimlapi.com?utm_source=tokenplus.app&utm_medium=referral) | 100% | 1x | Pay As You Go | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aimlapi) |
-| 448 | [LLM Gateway](https://llmgateway.io?utm_source=tokenplus.app&utm_medium=referral) | 105% | 1x | 按量（Credits） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/llm-gateway) |
-| 449 | [TrustedRouter](https://trustedrouter.com?utm_source=tokenplus.app&utm_medium=referral) | 106% | 1x | Prepaid credits | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/trustedrouter) |
-| 450 | [AmAPI](https://amapi.ai?utm_source=tokenplus.app&utm_medium=referral) | 720% | 7.2x | OpenAI 官方API，极度稳定，适合企业用户（openai-official） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/amapi) |
+| 344 | [Safa API](https://api.discordtool.vip?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | pro池稳定不降智，可蒸馏（GPT专用） | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/safaapi) |
+| 345 | [旺旺中转站](https://api.bbww.top?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | Codex专用（0.3倍率）（Codex） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/api-bbww-top) |
+| 346 | [MFAPI](https://mfttai.com?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | GPT 系列模型，支持生图（GPT） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/mfapi) |
+| 347 | [听澜](https://tinglan.si?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | Codex （可外接 Pro号池 假一赔十）（vip2_pro） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/mochiapi) |
+| 348 | [星思研](https://gzxsy.vip?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | 套餐-Codex分组（套餐-Codex） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/gzxsy-vip) |
+| 349 | [米 Token](https://metoken.cc/register?aff=4Yfj&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | Codex专用分组-企业级号池 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/metoken) |
+| 350 | [TokenGood](https://tokengood.net?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | 0 注入满血不降智，98+% 缓存（OpenAI） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/tokengood) |
+| 351 | [Code0.ai](https://console.code0.ai/register?aff=Sa4w&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 1x（站内基价是官方的 0.3 倍） | Code X · GPT-6.1 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/code0) |
+| 352 | [CCPlus](https://hk.ccplus.site/register?aff=T73X4KGUNEXS&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | codex-gpt-plus（低速低稳） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ccplus) |
+| 353 | [翼颢AI](https://api.xinsuan.pro/register?aff=KC0S&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | ChatGPT PRO特惠分组 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xinsuan) |
+| 354 | [TabCode](https://tabcode.cc?utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.375x | 0.375倍率（相当于0.3元一刀）；便宜好用 低价vibe首选（Codex-Plus号池） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/tabcode) |
+| 355 | [圣诞老人AI](https://santaa.ai/register?aff=ADH2SSVJTL8Y&utm_source=tokenplus.app&utm_medium=referral) | 4.4% | 0.3x | GPT不降智 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/santaa) |
+| 356 | [ClaudeCN](https://claudecn.top/register?aff=MpKd&utm_source=tokenplus.app&utm_medium=referral) | ≥4.6% | 0.5x | 高级开发者套餐 · gpt-codex · GPT-5.6 Sol | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/claudecn) |
+| 357 | [Constreet](https://constreet.cc?utm_source=tokenplus.app&utm_medium=referral) | ≥4.7% | 0.4x | 实际折扣为余额的80%，全分组通用（团队版 · Codex-GPT） | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/constreet) |
+| 358 | [万径归一](https://www.shwll.cn/register?aff=uYip&utm_source=tokenplus.app&utm_medium=referral) | 4.9% | 0.05x | gpt-不降智-经济 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/shwll) |
+| 359 | [CoderPlan](https://coderplan.ai?utm_source=tokenplus.app&utm_medium=referral) | 5.1% | 0.35x | Codex Pro 满血 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/coderplan) |
+| 360 | [AI Tokens Flux](https://aitokensflux.com?utm_source=tokenplus.app&utm_medium=referral) | 5.1% | 0.35x | cx-Pro(满血)-不限客户端（codex） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ai-tokens-flux) |
+| 361 | [MonkingAI](https://www.monking.ai/register?aff=dGzK&utm_source=tokenplus.app&utm_medium=referral) | 5.1% | 0.35x | codex-Pro | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/monking-ai) |
+| 362 | [Abyss The One](https://api.shaxia.work/register?aff=UDC85AD76GAR&utm_source=tokenplus.app&utm_medium=referral) | 5.1% | 0.35x | 稳定分组 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/shaxia) |
+| 363 | [Dm AI](https://www.dmiai.xyz/register?aff=QZ4H34D659JX&utm_source=tokenplus.app&utm_medium=referral) | 5.1% | 0.35x | codex | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/dmiai) |
+| 364 | [runapi](https://runapi.co/register?aff=ilfc&utm_source=tokenplus.app&utm_medium=referral) | 5.1% | 0.12963x | 特惠不降智codex pro号池（codex-sale） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/runapi) |
+| 365 | [大耳朵胡图图中转站](https://bighututu.me?utm_source=tokenplus.app&utm_medium=referral) | ≥5.3% | 1x（站内基价是官方的 0.8 倍） | default · GPT-5.6 Sol | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/bighututu) |
+| 366 | [Ekan8](https://api.ekanw.com?utm_source=tokenplus.app&utm_medium=referral) | 5.5% | 1x | 按量 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ekan8) |
+| 367 | [API GetEzClaw](https://api.getezclaw.com?utm_source=tokenplus.app&utm_medium=referral) | 5.5% | 2.5x | GPT 專用（chatgpt） | 按量 | 2026-11-24 | [详情](https://www.tokenplus.app/s/api-getezclaw) |
+| 368 | [ChunXue API](https://www.chunxueapi.com?utm_source=tokenplus.app&utm_medium=referral) | 5.6% | 0.38x | 禁蒸馏,禁破限,一号一IP不降智 无注入长任务稳定（GPT模型专用） | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/chunxue-api) |
+| 369 | [APIHopper](https://apihopper.com/register?aff=doUs&utm_source=tokenplus.app&utm_medium=referral) | 5.6% | 0.07x（站内基价是官方的 0.8 倍） | premium · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/apihopper) |
+| 370 | [HohoAI](https://hohocode.ai?utm_source=tokenplus.app&utm_medium=referral) | 5.6% | 1x | 默认分组（default） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/hohoai) |
+| 371 | [HolySheep AI](https://www.holysheep.cn/pricing?utm_source=tokenplus.app&utm_medium=referral) | ≥5.6% | 1x | LLM 套餐 · 企业版 | 套餐 | 2026-12-29 | [详情](https://www.tokenplus.app/s/holysheep) |
+| 372 | [APINebula](https://apinebula.com?utm_source=tokenplus.app&utm_medium=referral) | 5.7% | 0.39x | 满血不降智不限流自建PRO号池！倍率根据成本变化浮动（CODEX） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/apinebula) |
+| 373 | [AOK API](https://aokapi.com?utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | GPT Pro 号池，首字极速，支持gpt-6.3-astra（Codex-专用） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aok) |
+| 374 | [Wander API](https://ai.gameyun.net?utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | OpenAI | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/wander) |
+| 375 | [小流云 API](https://ai.xlyun.pro/sign-up?aff=8RTa&utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 1x（站内基价是官方的 0.4 倍） | default · GPT-5.6 Sol | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/xlyun) |
+| 376 | [Jerry API](https://www.jerryapi.com?utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | 默认分组（OPENAI） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/jerryapi) |
+| 377 | [球球Token](https://qiuqiutoken.net?utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | ⛔禁止蒸馏破限， 自动审查封号，永不解封，gpt不降智、不降速（GPT-Pro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/qiuqiutoken-com) |
+| 378 | [AnyRoute](https://cc.anyroute.io?utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | 满血不降智，85%缓（GPT - Pro） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/anyroute) |
+| 379 | [Logits Token](https://logitstoken.com/register?aff=ptVt&utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | gpt企业级，首字超15s减免 10%，超30s全免（GPT慢必赔） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/logitstoken) |
+| 380 | [VelaMost](https://velamost.com/register?aff=3xma&utm_source=tokenplus.app&utm_medium=referral) | 5.9% | 0.4x | codex稳定线路 5x号池（codex） | 按量 | 2026-11-20 | [详情](https://www.tokenplus.app/s/velamost) |
+| 381 | [Yomi API](https://yomiapi.com/r/GXAIIWlxr01H?utm_source=tokenplus.app&utm_medium=referral) | 6.1% | 0.06x | 站长主推，智商在线，高峰期可能线路会拥挤，波动时请切换其他线路（GPT 特惠线路优化） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/yomiapi) |
+| 382 | [熊猫API](https://api520.pro?utm_source=tokenplus.app&utm_medium=referral) | 6.3% | 1x（站内基价是官方的 107.8 倍） | default · GPT-5.6 Terra | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/api520-pro) |
+| 383 | [青鸟 API](https://bluebirdapi.com/register?aff=IXBu&utm_source=tokenplus.app&utm_medium=referral) | 6.4% | 0.06x | 低价plus分组，性价比高，稳定性不保证（gpt-plus） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/bluebirdapi) |
+| 384 | [聚星AI](https://juxingai.top?utm_source=tokenplus.app&utm_medium=referral) | 6.7% | 0.8x（站内基价是官方的 0.5736 倍） | gpt · GPT-5.4 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/juxingai-top) |
+| 385 | [noonoo.ai](https://noonoo.ai?utm_source=tokenplus.app&utm_medium=referral) | 7.0% | 1x（站内基价是官方的 0.07 倍） | default · GPT-5.5 | 按量 | 2026-11-24 | [详情](https://www.tokenplus.app/s/noonoo) |
+| 386 | [DawCode](https://dawclaudecode.com?utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.5x | codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】（codex） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dawcode) |
+| 387 | [DDS Hub](https://www.ddshub.cc?utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.5x | 推荐使用 CodeX 调用（CodeX基础分组） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ddshub) |
+| 388 | [Omgt API](https://newapi.omgteam.me?utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 1x | codex分组（default） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/omgt) |
+| 389 | [4Router](https://4router.net?utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.5x | Gpt严选号池{red\|（Gpt推荐选这个）}（GptHyper） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/4router) |
+| 390 | [APIKEY.FUN](https://apikeyfun.com?utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.5x | ChatGPT 正价 Pro 号池，福利分组，满血不降智，支持外接，但高峰期可能会比较繁忙，不建议用于生产环境。（Codex Lite（特价福利）） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/apikeyfun-com) |
+| 391 | [AIGC Token](https://aigc-token.com/sign-up?aff=JTXe&utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.5x | 逆向分组（逆向openai） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aigc-token) |
+| 392 | [QuickRouter](https://quickrouter.ai?utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.07354x | 特价codex | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/quickrouter) |
+| 393 | [OfApp.cn](https://api.ofapp.cn/register?aff=RRC2V4MHHQ2S&utm_source=tokenplus.app&utm_medium=referral) | 7.4% | 0.5x | ✓ 官 Key 融合高速稳定第一不降智 ✓ Luna 费用见模型广场。（GPT Codex - 企业版 - 限时强制Ultra-Fast八倍速） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/ofapp) |
+| 394 | [AceToken.ai](https://acetoken.ai?utm_source=tokenplus.app&utm_medium=referral) | 7.5% | 0.075x | GPT 全系与生图 · 最省 · 官方价 7.5%（GPT自营） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/acetoken-ai) |
+| 395 | [Duckcode](https://duckcode.cn?utm_source=tokenplus.app&utm_medium=referral) | 7.8% | 1x | 已支持最新模型，GPT-6.3-astra，生图最便宜。生图ID：gpt-image-2， 支持新模型：gpt-6.3-astra、gpt-6.2-astra、gpt-6.2-sol（标准级-codex） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/duckcode) |
+| 396 | [UoCode](https://www.uocode.com?utm_source=tokenplus.app&utm_medium=referral) | 8.0% | 0.08x | 特惠渠道穩定性一般（GTP Codex 全家桶） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/uocode) |
+| 397 | [LinoRoute](https://linoroute.com/register?aff=kOd4&utm_source=tokenplus.app&utm_medium=referral) | 8.1% | 0.080894x | Codex-Gpt-1 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/linoroute) |
+| 398 | [兔子API](https://api.tu-zi.com?utm_source=tokenplus.app&utm_medium=referral) | 8.2% | 0.8x | Codex | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/tuzi) |
+| 399 | [BeefAPI](https://beefapi.com?utm_source=tokenplus.app&utm_medium=referral) | 8.8% | 0.6x | 官方满血gpt pro 20x 号池！ 上下文和记忆拉满！（gpt-pro） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/beefapi) |
+| 400 | [7470AI基地](https://www.7470.cn/sign-up?aff=HBH4&utm_source=tokenplus.app&utm_medium=referral) | 8.8% | 0.6x | 默认分组（default） | 按量 | 2026-11-27 | [详情](https://www.tokenplus.app/s/ai7470) |
+| 401 | [OmniaKey](https://omniakey.com?utm_source=tokenplus.app&utm_medium=referral) | 9.0% | 1x | OpenAI | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/omniakey) |
+| 402 | [ChatGPT API](https://chatgpt-api.dev?utm_source=tokenplus.app&utm_medium=referral) | 9.0% | 0.09x | 按量付费 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/chatgpt-api-dev) |
+| 403 | [开桥](https://openqiao.com/register?aff=CBQMCUF8HXF7&utm_source=tokenplus.app&utm_medium=referral) | 9.6% | 0.65x | v6.2 方案2 GPT Pro特惠按量（上游 G#11）（GPT Pro特惠按量） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/openqiao) |
+| 404 | [AIAPI.world](https://aiapi.world?utm_source=tokenplus.app&utm_medium=referral) | 10.0% | 0.1445x（站内基价是官方的 0.69 倍） | 全部分组（0.1445x） · GPT-5.5 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aiapiworld) |
+| 405 | [Modelsell](https://modelsell.com?utm_source=tokenplus.app&utm_medium=referral) | 10% | 0.1x | 由 Codex Pro 号池组成，不降智版本（Codex Pro） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/modelsell) |
+| 406 | [Primordial AI](https://www.primoraihub.com?utm_source=tokenplus.app&utm_medium=referral) | 10% | 1x（站内基价是官方的 0.1 倍） | default · GPT-5.5 | 按量 | 2026-11-26 | [详情](https://www.tokenplus.app/s/primordial) |
+| 407 | [Api.Airforce](https://api.airforce?utm_source=tokenplus.app&utm_medium=referral) | 10% | 1x（站内基价是官方的 0.1 倍） | 按量付费 · GPT-6 Astra | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/api-airforce) |
+| 408 | [OneNode API](https://www.onenode.space?utm_source=tokenplus.app&utm_medium=referral) | 10% | 1x（站内基价是官方的 0.18 倍） | default · GPT-5.6 Sol | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/onenode-api) |
+| 409 | [WorldBase](https://worldbase.ai/register?aff=EL25TGYF689B&utm_source=tokenplus.app&utm_medium=referral) | 10% | 1x | openai | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/worldbase) |
+| 410 | [Aiberm](https://aiberm.com?utm_source=tokenplus.app&utm_medium=referral) | 10% | 0.23x（站内基价是官方的 0.445714 倍） | default · GPT-5.3 Codex | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aiberm) |
+| 411 | [DAPI](https://dapicloud.com?utm_source=tokenplus.app&utm_medium=referral) | 10% | 0.7x | 满血pro20x号池官方中转，量大管饱（gpt-精品-个人版） | 按量 | 2026-11-24 | [详情](https://www.tokenplus.app/s/dapi) |
+| 412 | [猪猪 API](https://kpzhu.com?utm_source=tokenplus.app&utm_medium=referral) | 11% | 0.1x | Gpt pro促销 | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/kpzhu) |
+| 413 | [Mirrorstages](https://www.mirrorstages.com?utm_source=tokenplus.app&utm_medium=referral) | 11% | 0.39x（站内基价是官方的 2 倍） | Codex Pro-2 · GPT-6.2 Sol | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/mirrorstages) |
+| 414 | [GPTX.CC](https://gptx.cc?utm_source=tokenplus.app&utm_medium=referral) | 12% | 1x（站内基价是官方的 0.8 倍） | OpenAI · GPT-5.6 Sol | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/gptx-cc) |
+| 415 | [ChipCloud](https://ai.chipcloud.cc?utm_source=tokenplus.app&utm_medium=referral) | 12% | 1x（站内基价是官方的 0.8 倍） | CodeX · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/chipcloud) |
+| 416 | [ApiBot](https://apibot.top/register?aff=YxNA&utm_source=tokenplus.app&utm_medium=referral) | 12% | 1x（站内基价是官方的 0.8 倍） | GPT · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/apibot) |
+| 417 | [WMB-AI](https://api.wmbai.com?utm_source=tokenplus.app&utm_medium=referral) | 12% | 0.2x（站内基价是官方的 0.8 倍） | Codex · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/wmb-ai) |
+| 418 | [hao.ai](https://hao.ai/r/K8N8Q7A1?utm_source=tokenplus.app&utm_medium=referral) | 12% | 0.15x（站内基价是官方的 0.8 倍） | OpenAI · 1.5 折 · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/haoai) |
+| 419 | [OneHop](https://onehop.ai/invite/U987JK?utm_source=tokenplus.app&utm_medium=referral) | 12% | 0.15x（站内基价是官方的 0.8 倍） | GPT · 85% OFF · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/onehop) |
+| 420 | [ePhone AI](https://platform.ephone.ai?utm_source=tokenplus.app&utm_medium=referral) | 12% | 0.15x（站内基价是官方的 0.8 倍） | OpenAI-混合 · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ephone) |
+| 421 | [MintPop API](https://api.mintpop.ai/register?aff=CXUYB658F2CV&utm_source=tokenplus.app&utm_medium=referral) | 13% | 0.9x | ChatGPT | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/mintpop) |
+| 422 | [4SAPI](https://4sapi.com/join-fcfyz7th?aff=6k23&utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | gpt官方编程模型(官方14%折扣)请勿蒸馏感谢！（Gpt-codex） | 按量 | 2026-11-24 | [详情](https://www.tokenplus.app/s/foursapi) |
+| 423 | [AbcRed AI](https://ai.feinian.net?utm_source=tokenplus.app&utm_medium=referral) | ≥15% | 1x | 标准倍率 1（站方：标准倍率按购买时固定，当前结算倍率会动态变化）（[周卡]50积分 · CODEX/GPT-US1-SUB2API） | 套餐 | 2026-12-30 | [详情](https://www.tokenplus.app/s/abcred) |
+| 424 | [ToCodex](https://user.tocodex.com?utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | default | 按量 | 2026-11-29 | [详情](https://www.tokenplus.app/s/tocodex) |
+| 425 | [大肘子API](https://api.dzzi.ai?utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | 默认按次分组，小白一般选这个即可（default） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/dzzi) |
+| 426 | [Clauddy](https://clauddy.com?utm_source=tokenplus.app&utm_medium=referral) | 15% | 1x | Codex Pro专用（OpenAI） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/clauddy) |
+| 427 | [ModelPod](https://modelpod.me/register?aff=7ZZX&utm_source=tokenplus.app&utm_medium=referral) | 15% | 0.15x | default | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/modelpod) |
+| 428 | [XycAi](https://xyc.ai/register?aff=2E2c&utm_source=tokenplus.app&utm_medium=referral) | 19% | 0.19x | 1x倍率、官方满血、官方母号、无任何限制、全模型长上下文、图片、搜索、适合大项目开发主要生产力（生图不用切换分组，直接均可按照1x倍率生成就行、除非排agent需要才需要切换到独立的GPT生图组）（GPT 企业版） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/xycai) |
+| 429 | [AICoding](https://aicoding.inc?utm_source=tokenplus.app&utm_medium=referral) | 19% | 0.19x | Codex 始终享受 1.9 折优惠，此设置仅适用于 Claude。（Codex） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/aicoding-sh) |
+| 430 | [CodeSome](https://codesome.ai?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | 建议使用 codex coding 稳定快速（codex） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/codesome) |
+| 431 | [Learn-AI](https://learn-ai.top?utm_source=tokenplus.app&utm_medium=referral) | 22% | 1.5x | 1.5（openai） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/learn-ai) |
+| 432 | [ClaudeAPI](https://apito.ai/zh/?utm_source=tokenplus.app&utm_medium=referral) | 31% | 1x（站内基价是官方的 0.3 倍） | default · GPT-6 Astra | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/claudeapi) |
+| 433 | [NX AIHUB](https://www.nxaihub.com?utm_source=tokenplus.app&utm_medium=referral) | 31% | 0.3x | 3折 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/nxaihub) |
+| 434 | [SudoCode](https://sudocode.us?utm_source=tokenplus.app&utm_medium=referral) | 35% | 2.4115x | 基础版-gpt/codex专用（vip gpt） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/sudocodeus) |
+| 435 | [Latix](https://app.latix.ai/register?aff=XfPi&utm_source=tokenplus.app&utm_medium=referral) | 41% | 0.4x | PR_Low | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/latix) |
+| 436 | [Draftworks](https://www.draftworks.dev?utm_source=tokenplus.app&utm_medium=referral) | 48% | 0.6x（站内基价是官方的 0.8 倍） | Base tier（40% off） · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/draftworks) |
+| 437 | [九六数字](https://api.jiu96.com/register?aff=K2B6KNX76PZS&utm_source=tokenplus.app&utm_medium=referral) | 59% | 3x | codex/(gpt/image)-余额结算 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/jiu96) |
+| 438 | [BeeRouter](https://beerouter.ai/register?invite=5GZ4X2Y&utm_source=tokenplus.app&utm_medium=referral) | 60% | 0.75x（站内基价是官方的 0.8 倍） | GPT · GPT-5.6 Sol | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/beerouter) |
+| 439 | [Ls. API](https://callxyq.xyz/register?aff=iHzY&utm_source=tokenplus.app&utm_medium=referral) | 67% | 4.5x | 一个key就可以调用全模型，时刻稳定（tokenroter） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/callxyq) |
+| 440 | [HaryAI](https://haryai.com?utm_source=tokenplus.app&utm_medium=referral) | 70% | 1x | GPT | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/haryai) |
+| 441 | [Poixe AI](https://poixe.com?utm_source=tokenplus.app&utm_medium=referral) | 80% | 0.8x | 平台折扣 8.0 折（ChatGPT 系列） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/poixe) |
+| 442 | [RouterLink](https://routerlink.ai?ref=jQqe1YQj&utm_source=tokenplus.app&utm_medium=referral) | 80% | 1x（站内基价是官方的 0.8 倍） | WORLD3 Router North America · GPT-5.6 Sol | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/routerlink) |
+| 443 | [OhMyGPT](https://x.dogenet.win/i/AIICON1A?utm_source=tokenplus.app&utm_medium=referral) | 88% | 0.9x | Standard · GPT ×0.9 | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/ohmygpt) |
+| 444 | [EasyRouter](https://easyrouter.io?utm_source=tokenplus.app&utm_medium=referral) | 100% | 1x | default | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/easyrouter) |
+| 445 | [AI Router](https://airouter.org?utm_source=tokenplus.app&utm_medium=referral) | 100% | 6.8x | 官方 API 直连（svip） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/airouter-org) |
+| 446 | [AI/ML API](https://aimlapi.com?utm_source=tokenplus.app&utm_medium=referral) | 100% | 1x | Pay As You Go | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/aimlapi) |
+| 447 | [LLM Gateway](https://llmgateway.io?utm_source=tokenplus.app&utm_medium=referral) | 105% | 1x | 按量（Credits） | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/llm-gateway) |
+| 448 | [TrustedRouter](https://trustedrouter.com?utm_source=tokenplus.app&utm_medium=referral) | 106% | 1x | Prepaid credits | 按量 | 2026-12-30 | [详情](https://www.tokenplus.app/s/trustedrouter) |
+| 449 | [AmAPI](https://amapi.ai?utm_source=tokenplus.app&utm_medium=referral) | 720% | 7.2x | OpenAI 官方API，极度稳定，适合企业用户（openai-official） | 按量 | 2026-12-29 | [详情](https://www.tokenplus.app/s/amapi) |
 
 ## 收录与纠错
 
